@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Preset name="03 バランス・クリーン" plugin="Guitar Tone Lab" vendor="Tone Lab" category="01 クリーン・きらめき" version="1.3.1">
+  <proc_chain state_plugin_version="1.3.1">
+    <Soft_Noise_Gate>
+      <Parameters x_pos="0.16" y_pos="0.14">
+        <PARAM id="attack" value="1.5" />
+        <PARAM id="hold" value="90" />
+        <PARAM id="knee" value="12" />
+        <PARAM id="on_off" value="1" />
+        <PARAM id="range" value="9" />
+        <PARAM id="ratio" value="1.7" />
+        <PARAM id="release" value="310" />
+        <PARAM id="thresh" value="-68" />
+      </Parameters>
+      <port_0 connection_0="1" connection_end_0="0" />
+    </Soft_Noise_Gate>
+    <GuitarML>
+      <Parameters x_pos="0.33" y_pos="0.14" tone_lab_bank_id="TL012">
+        <PARAM id="condition" value="0.25" />
+        <PARAM id="gain" value="-1" />
+        <PARAM id="on_off" value="1" />
+        <PARAM id="sample_rate_corr_filter" value="1" />
+      </Parameters>
+      <port_0 connection_0="2" connection_end_0="0" />
+    </GuitarML>
+    <Amp_IRs>
+      <Parameters x_pos="0.5" y_pos="0.14">
+        <PARAM id="gain" value="0" />
+        <PARAM id="ir" value="0" />
+        <PARAM id="mix" value="1" />
+        <PARAM id="on_off" value="1" />
+      </Parameters>
+      <port_0 connection_0="3" connection_end_0="0" />
+    </Amp_IRs>
+    <Graphic_EQ>
+      <Parameters x_pos="0.67" y_pos="0.14">
+        <PARAM id="gain_0" value="-1" />
+        <PARAM id="gain_1" value="0" />
+        <PARAM id="gain_2" value="0" />
+        <PARAM id="gain_3" value="0" />
+        <PARAM id="gain_4" value="1" />
+        <PARAM id="gain_5" value="-1" />
+        <PARAM id="on_off" value="1" />
+      </Parameters>
+      <port_0 connection_0="4" connection_end_0="0" />
+    </Graphic_EQ>
+    <Smooth_Reverb>
+      <Parameters x_pos="0.67" y_pos="0.43">
+        <PARAM id="decay" value="950" />
+        <PARAM id="high_cut" value="5800" />
+        <PARAM id="low_cut" value="180" />
+        <PARAM id="mix" value="0.08" />
+        <PARAM id="on_off" value="1" />
+        <PARAM id="relax" value="0.55" />
+      </Parameters>
+      <port_0 connection_0="5" connection_end_0="0" />
+    </Smooth_Reverb>
+    <Clean_Gain>
+      <Parameters x_pos="0.5" y_pos="0.43">
+        <PARAM id="extend" value="1" />
+        <PARAM id="gain" value="0" />
+        <PARAM id="gain_extended" value="12.0" />
+        <PARAM id="invert" value="0" />
+        <PARAM id="on_off" value="1" />
+      </Parameters>
+      <port_0 connection_0="-1" connection_end_0="0" />
+    </Clean_Gain>
+    <Input>
+      <Parameters x_pos=".005" y_pos=".29">
+        <PARAM id="on_off" value="1.0" />
+      </Parameters>
+      <port_0 connection_0="0" connection_end_0="0" />
+    </Input>
+    <Output>
+      <Parameters x_pos=".87" y_pos="0.43">
+        <PARAM id="on_off" value="1.0" />
+      </Parameters>
+    </Output>
+  </proc_chain>
+  <extra_info />
+</Preset>

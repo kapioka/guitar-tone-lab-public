@@ -1,0 +1,2511 @@
+{
+  "format": 1,
+  "source_repo": "https://github.com/GuitarML/ToneLibrary",
+  "source_commit": "d32a73f59501713923a6e28cca3343db3470a9b8",
+  "license": "GPL-3.0",
+  "license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+  "packs": [
+    {
+      "name": "Proteus_Tone_Packs.zip",
+      "url": "https://github.com/GuitarML/ToneLibrary/releases/download/v1.0/Proteus_Tone_Packs.zip",
+      "size": 11052839,
+      "sha256": "f5737bd873c095a71cc092e40508d780cb9b817b56bf46587e80338ecb877636"
+    },
+    {
+      "name": "Community_Video_Tones_Oct22_2022.zip",
+      "url": "https://github.com/GuitarML/ToneLibrary/releases/download/v1.0/Community_Video_Tones_Oct22_2022.zip",
+      "size": 784297,
+      "sha256": "b5369e73c70e6bd62fc6a2c91cf2a388841465ef0282656a37b44342d263a9f0"
+    },
+    {
+      "name": "Proteus_Tones.zip",
+      "url": "https://github.com/GuitarML/ToneLibrary/releases/download/v1.0/Proteus_Tones.zip",
+      "size": 2604113,
+      "sha256": "dc603019dd823c91593c86e817aa8d69c18da99edbe9f2d4953809af5468526f"
+    }
+  ],
+  "models": [
+    {
+      "id": "TL001",
+      "label": "6505Plus Red DirectOut",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/6505Plus_Red_DirectOut.json",
+      "sha256": "29b203caa824d209603b4e47bc25cb0e2736f94cb3d2165c4275980c2be200e3",
+      "semantic_sha256": "08baadfde8ee31b4e531dc3359f7126664d5069e49c9c346a05c492cd55e7d28",
+      "size": 150170,
+      "inputs": 1
+    },
+    {
+      "id": "TL002",
+      "label": "BlackstarHT40 AmpClean",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/BlackstarHT40_AmpClean.json",
+      "sha256": "00cb6186fdbf927633ffafbc0b036002b6dfddb45fa04450f4c1c4d7baf4c733",
+      "semantic_sha256": "39a4cf56645e1374236afcc180936c753938aa1f989359d6a509d88f1124b43d",
+      "size": 152782,
+      "inputs": 1
+    },
+    {
+      "id": "TL003",
+      "label": "BlackstarHT40 AmpHighGain",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/BlackstarHT40_AmpHighGain.json",
+      "sha256": "d1f93bfeea200cde3fd0912a432d1544f0e4299917f2edd9892c052406246a99",
+      "semantic_sha256": "1f799090c4060eec1b350f555cc44f9e1629c986c07e87599cd8c6841ae0930b",
+      "size": 153395,
+      "inputs": 1
+    },
+    {
+      "id": "TL004",
+      "label": "BlackstarHT40 GainKnob SM57mic",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/BlackstarHT40_GainKnob_SM57mic.json",
+      "sha256": "d8e7607a16b59e33c83bc83e9691db013ea20d5d438b1f35a469e9a479e07ed7",
+      "semantic_sha256": "6bdae8a9da2ad96d7f94a011559152a7d7351bc6f6e52b68dc39fd2e6a56a00b",
+      "size": 162373,
+      "inputs": 2
+    },
+    {
+      "id": "TL005",
+      "label": "DumbleKit HighG DirectOut",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/DumbleKit_HighG_DirectOut.json",
+      "sha256": "a56d344eabe68b3946c3070b7fd5882c97e0bfb2958abbfd88aa5691baaab94c",
+      "semantic_sha256": "7a4e9ecefe400c7c024a161b8d35a92b4ca2fdb86fe970cc12ab8005a56e74dc",
+      "size": 151233,
+      "inputs": 1
+    },
+    {
+      "id": "TL006",
+      "label": "DumbleKit LowG DirectOut",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/DumbleKit_LowG_DirectOut.json",
+      "sha256": "3326fe5644411271c4c38353eb495096b9bbe4312258d81010964179eaf38b00",
+      "semantic_sha256": "da2f352f37ea34cc296819b00b1b61fd35ae63818f8036df1036ca889454b998",
+      "size": 151695,
+      "inputs": 1
+    },
+    {
+      "id": "TL007",
+      "label": "EthosLeadChan GainKnob",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/EthosLeadChan_GainKnob.json",
+      "sha256": "567b9b718408c7492a91061adf636c54e4123fc6c49617f66b5223c9095a2371",
+      "semantic_sha256": "156b5ffc4d039fa7936ba4e5de205a8f695a4399c3d4ee97d110f58f57ec3586",
+      "size": 159997,
+      "inputs": 2
+    },
+    {
+      "id": "TL008",
+      "label": "MatchlessSC30 Ch1 DirectOut",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/MatchlessSC30_Ch1_DirectOut.json",
+      "sha256": "8fd19774613b1a569c337df3fe5bd05a18dc3d63240081f01e1de7fd5ca2dee7",
+      "semantic_sha256": "39f45a9ab2e2a2de1caa093e77a61ef869df51c9cacedfc6e4b54b29b5f62c4a",
+      "size": 152252,
+      "inputs": 1
+    },
+    {
+      "id": "TL009",
+      "label": "MesaIICplus Drive8 5EQoff",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/MesaIICplus_Drive8_5EQoff.json",
+      "sha256": "df6fa24ef4c9b5a30bccc6ed21e07eec53ec286df61baa725a199e5250ed86f9",
+      "semantic_sha256": "03233770920fc2d5fef864ec515e87e7476010940feb307de98be56854e19b6f",
+      "size": 151725,
+      "inputs": 1
+    },
+    {
+      "id": "TL010",
+      "label": "MesaMiniRec HighGain DirectOut",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/MesaMiniRec_HighGain_DirectOut.json",
+      "sha256": "83f6b792b57e335d98580c7eefe15660389b90fbc5e3e45b8212f0d1c1e4ee8f",
+      "semantic_sha256": "a9ee97ed009e04bef8dcb9b9dd3afca9408547b344d93d86dd4b29c5fa7f42ef",
+      "size": 153135,
+      "inputs": 1
+    },
+    {
+      "id": "TL011",
+      "label": "Mesa IICplus DriveKnob DirectOut",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/Mesa_IICplus_DriveKnob_DirectOut.json",
+      "sha256": "40d79137ce18cb2b0d75c12abe27adcb21e167ded465a465fb44f319a5749a3a",
+      "semantic_sha256": "9fe508c51273c23b7e0d30bf3868caa3a02c30854de84760622a29cf91482613",
+      "size": 153598,
+      "inputs": 2
+    },
+    {
+      "id": "TL012",
+      "label": "PrincetonAmp Clean",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/PrincetonAmp_Clean.json",
+      "sha256": "c80e0fb7ca8da4148b0d35f3027b456bafcf8f4c4bc4782c87252b997bbdcaf7",
+      "semantic_sha256": "e02b9a3f464d8fd74a2c7d8abc2672d9a103ef4a4f789e02179f9abe89c7fc63",
+      "size": 159521,
+      "inputs": 1
+    },
+    {
+      "id": "TL013",
+      "label": "RockmanXPR HighGain",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/RockmanXPR_HighGain.json",
+      "sha256": "6ce24ee4b938d287803557029105fdd2d8eabefbe7db2e9d38396f3ad0e45f16",
+      "semantic_sha256": "6c1931e4bac1d149ab37b6a5545336734dabab9ea0cc12bfe1af7a560f0dc17a",
+      "size": 153535,
+      "inputs": 1
+    },
+    {
+      "id": "TL014",
+      "label": "Splawn OD FractalFM3 HighGain",
+      "group": "AmpPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/Splawn_OD_FractalFM3_HighGain.json",
+      "sha256": "1c8ea96e2e201bcea61cdc0ba32ee65841936af41feef1a30bdb5accc97e5032",
+      "semantic_sha256": "35bcd8ce8ee86b3455a0f24f6967dd67c1dd8208e8a4e56547232ff37a3f223c",
+      "size": 156423,
+      "inputs": 1
+    },
+    {
+      "id": "TL015",
+      "label": "BadCat50 HighGain DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/BadCat50_HighGain_DIRECT.json",
+      "sha256": "aba91b39d1919a9163baebd9099cd33a4d0096b90b2a1864788c7b576a603ac6",
+      "semantic_sha256": "9330786f2638f58e8c55744e207c2fc804fe687da18e8fa7e2dd98622f5c2672",
+      "size": 157056,
+      "inputs": 1
+    },
+    {
+      "id": "TL016",
+      "label": "BadCat50 HighGain PREAMP",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/BadCat50_HighGain_PREAMP.json",
+      "sha256": "b930f30a83066ad98db8e2b3fd7323bf79c66980554b3c3b782c4ca774ce683b",
+      "semantic_sha256": "fdf8d7e3cf1b361fc41c83b1a976656001ff528d1317be2127c294440ebabb99",
+      "size": 158307,
+      "inputs": 1
+    },
+    {
+      "id": "TL017",
+      "label": "BadCat50 MedGain DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/BadCat50_MedGain_DIRECT.json",
+      "sha256": "0e068e642a86b815641e2317fa0db0ce7f475d470fb3b0c4a3925352b45ca6a0",
+      "semantic_sha256": "450f1d3bbd800ad12b440161d30b25ccff25e8552c2705fbfd48f95b96bc0039",
+      "size": 155440,
+      "inputs": 1
+    },
+    {
+      "id": "TL018",
+      "label": "BadCat50 MedGain PREAMP",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/BadCat50_MedGain_PREAMP.json",
+      "sha256": "827ad074c509635a335907a60f06c2b7aaeb5a4575bf69138f1e096f8d75ca6b",
+      "semantic_sha256": "7d747831b0d02f8cd4d276abcf5e5a4ae8efdf77dcc162d5fddf77fbd821b28a",
+      "size": 158179,
+      "inputs": 1
+    },
+    {
+      "id": "TL019",
+      "label": "NeuralJohnClean DirectOut",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/NeuralJohnClean_DirectOut.json",
+      "sha256": "d010ec633f4a8230dfb1b10cbe84a8567d69a81e3eac07e241a07cdb212d97ae",
+      "semantic_sha256": "ac0a68ffa67260719da1d8e8dc856c9827e2e03d3e78de2383781ac2a3fb80e5",
+      "size": 150968,
+      "inputs": 1
+    },
+    {
+      "id": "TL020",
+      "label": "PeaveyBandit Chan1 saturated",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/PeaveyBandit_Chan1_saturated.json",
+      "sha256": "ca23aae2ec4c2fe341c2c6caa9bf6b5420a0c59681c7da53a5e26919e995f0ef",
+      "semantic_sha256": "d9a6273d0b7dd51a023cbd796898fd63b6b4535ba330134b0d070fff4b5f7694",
+      "size": 153835,
+      "inputs": 1
+    },
+    {
+      "id": "TL021",
+      "label": "PeaveyBandit Chan2 clean",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/PeaveyBandit_Chan2_clean.json",
+      "sha256": "752b0def010dd6940c5aa2415e5ae20dc8464c6c81a221baef4c0fe69c446b0e",
+      "semantic_sha256": "c1d443b35f950b5975ae8bc1fc7bb65bc7d1c34118d5053937815f81bfac1a9f",
+      "size": 150778,
+      "inputs": 1
+    },
+    {
+      "id": "TL022",
+      "label": "ShiftTwin Clean1 PREAMP",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/ShiftTwin_Clean1_PREAMP.json",
+      "sha256": "fc849bfb5ca36c8949d7024d0b5666620f387eaf21d2a4e2be2445e54e4c6de1",
+      "semantic_sha256": "3a06242b8a422045f9f9880ab27983bfc8bb64028389f17d35921218363d8ee6",
+      "size": 155795,
+      "inputs": 1
+    },
+    {
+      "id": "TL023",
+      "label": "ShiftTwin Clean2 PREAMP",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/ShiftTwin_Clean2_PREAMP.json",
+      "sha256": "34545f1c86d0bca9ecaf41c1d04adccf1f70d87851b2c9e3a57acd3c43ccebd7",
+      "semantic_sha256": "8e1e04ba17f861afb6611cd17514eaa6e4eb960c8b146fc9c04a108639c1a263",
+      "size": 153846,
+      "inputs": 1
+    },
+    {
+      "id": "TL024",
+      "label": "ShiftTwin Demon PREAMP",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/ShiftTwin_Demon_PREAMP.json",
+      "sha256": "a953b420bbd99c650ee56102605f70baac10f2bfe8c20fd8a79640a551ed8b22",
+      "semantic_sha256": "76c8cb784e40fe84ede518c684398def5258f427fb6675975f217871280dcd4f",
+      "size": 154832,
+      "inputs": 1
+    },
+    {
+      "id": "TL025",
+      "label": "ShiftTwin StampedeDT PREAMP",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/ShiftTwin_StampedeDT_PREAMP.json",
+      "sha256": "78a2c18e123d8717f0855de27c149b97bfa3b8e07514d1237eb80d9a7709e957",
+      "semantic_sha256": "242eba6ea789ce3b6f22f8dc57279d89dcfba022b2b8deced6d516d183c841a1",
+      "size": 154091,
+      "inputs": 1
+    },
+    {
+      "id": "TL026",
+      "label": "SoundCity50 LowGain DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/SoundCity50_LowGain_DIRECT.json",
+      "sha256": "83a7e887c68ae859830ff46e4c1fdd61c06e09d87c8e22d1f2d8fce263073fae",
+      "semantic_sha256": "a8bdfe49466a2424098f7cf0e077386dc1ac0f345cf568ec349c6484f495ba41",
+      "size": 155468,
+      "inputs": 1
+    },
+    {
+      "id": "TL027",
+      "label": "SoundCity50 ThroneTorcher DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/SoundCity50_ThroneTorcher_DIRECT.json",
+      "sha256": "6ca326048195876416152863f267d95ef36156577d2af3cd173c1003984253e0",
+      "semantic_sha256": "66d1a7e0bff394b1f861cb878f00128af6c09f6058d23f12f9cac70c8b19306b",
+      "size": 149848,
+      "inputs": 1
+    },
+    {
+      "id": "TL028",
+      "label": "Sovtek50 Clean DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/Sovtek50_Clean_DIRECT.json",
+      "sha256": "f626a32a403aa8dee6b5cac3133f9a0f49ffcee2d0183a10ba12f2963655953c",
+      "semantic_sha256": "142d81012198ce34441dc176c1dbb2f1b2d630ee17830270c591a5ffe54ded0d",
+      "size": 158281,
+      "inputs": 1
+    },
+    {
+      "id": "TL029",
+      "label": "Sovtek50 DodFX56B-2 DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/Sovtek50_DodFX56B-2_DIRECT.json",
+      "sha256": "a6b37d0f7d1b16fca0d2ff3e4c96526af55fc97b1bd401daab84ec8023261d75",
+      "semantic_sha256": "ce244c1652aea65b5af31a1a11cf9df615b82bff764855a14b6b739b633a30f3",
+      "size": 150107,
+      "inputs": 1
+    },
+    {
+      "id": "TL030",
+      "label": "Sovtek50 DodFX56B DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/Sovtek50_DodFX56B_DIRECT.json",
+      "sha256": "ef6012edd26ccbc7b7408a8ac372c8a28fee2b69d43373b181587f63d91a5540",
+      "semantic_sha256": "fe16c44b2971560a112ffb2c2ee03f26d07b109566cb57cc9d46e2b9b0f21acf",
+      "size": 151134,
+      "inputs": 1
+    },
+    {
+      "id": "TL031",
+      "label": "Sovtek50 MedGain DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/Sovtek50_MedGain_DIRECT.json",
+      "sha256": "2ff98df94e02341c883eba737c2fdab5a706eb5b760f5d8d5d64a99e69b6b87d",
+      "semantic_sha256": "32bc8a4577c5cd989e093d6cea6be863ca4379d74ad19f9fb80685c4e32f8470",
+      "size": 157836,
+      "inputs": 1
+    },
+    {
+      "id": "TL032",
+      "label": "Sovtek50 StampedeDT DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/Sovtek50_StampedeDT_DIRECT.json",
+      "sha256": "82520c8dabaaf1fec15b0351bf88d1dfbcf8a409024e8cde412f73458d91be70",
+      "semantic_sha256": "e6e0c3211d7e9d3546cbd3aaec4d72e7f311a2ad1d103e54a57e8988e974d9cc",
+      "size": 150867,
+      "inputs": 1
+    },
+    {
+      "id": "TL033",
+      "label": "Sovtek50 ThroneTorcher DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/Sovtek50_ThroneTorcher_DIRECT.json",
+      "sha256": "136b920c5d45827ada5459d8cc908c61766ad7fed5719528ee0e96b5f37a1d59",
+      "semantic_sha256": "4c7a1d405bf45ec9e8a2a812965a5be7e92147248e9622ed20b223bfe8b229be",
+      "size": 151790,
+      "inputs": 1
+    },
+    {
+      "id": "TL034",
+      "label": "YamahaT50 HighGain-mid4 DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/YamahaT50_HighGain-mid4_DIRECT.json",
+      "sha256": "731808869c4631c135b750836de76a291d16dc084678400956e283da67fa4165",
+      "semantic_sha256": "0ed6eba0c3138cd5581d3b8b4d8f3163e30a18224beeb3fc1bb1c781003d6593",
+      "size": 151525,
+      "inputs": 1
+    },
+    {
+      "id": "TL035",
+      "label": "YamahaT50 HighGain-mid6 DIRECT",
+      "group": "AmpPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack2/YamahaT50_HighGain-mid6_DIRECT.json",
+      "sha256": "c194dec016b17632dcbd745bc21668f7bd4502dbff3c3f25cf77cf6d7e79a955",
+      "semantic_sha256": "39f175cc80b35c16c86ca807480e87d940adb25f3636e541b6c695b396eb46bd",
+      "size": 151547,
+      "inputs": 1
+    },
+    {
+      "id": "TL036",
+      "label": "ENGL E430 Clean EdoardoNapoli",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/ENGL_E430_Clean_EdoardoNapoli.json",
+      "sha256": "fd8b819b4df90e769d8b69c633d014143264406b2532ec09361eff4ed7e08f2e",
+      "semantic_sha256": "7a01b167ad30c4755aff8adb87c45ac77f7b544de1999e1034cc1219b0883805",
+      "size": 152049,
+      "inputs": 1
+    },
+    {
+      "id": "TL037",
+      "label": "ENGL E645 Clean EdoardoNapoli",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/ENGL_E645_Clean_EdoardoNapoli.json",
+      "sha256": "2b8e4b13215c8eda06ea12bd957856b9b862bd41e2f92b724fde4d065e705327",
+      "semantic_sha256": "945eb1826a261307167a9c33225062d1a0e56ccb5c7bd8fc52099d268d2e3ea3",
+      "size": 150053,
+      "inputs": 1
+    },
+    {
+      "id": "TL038",
+      "label": "ENGL Tube Toner E430",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/ENGL_Tube_Toner_E430.json",
+      "sha256": "0245f86f660634c9973a8da2dcd5b137418d508f4a08178733e9b86855cde90b",
+      "semantic_sha256": "6c4de97e106eb3d6a9fbf6e3f4a24ba849b2e1eaffca9359d4d84854c8b60f7a",
+      "size": 151220,
+      "inputs": 1
+    },
+    {
+      "id": "TL039",
+      "label": "ElCoyote Trainwreck Clean",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/ElCoyote_Trainwreck_Clean.json",
+      "sha256": "8bf75121937a17567ed42fc4187d6ae9089ca4f28d18e939ad3ff20bfa0eab51",
+      "semantic_sha256": "b3b962e4f126de9096b2bb48cb9e95ba7e34e156b92f4dc1e86a0a5a6070458a",
+      "size": 161737,
+      "inputs": 1
+    },
+    {
+      "id": "TL040",
+      "label": "ElCoyote Trainwreck Crunch",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/ElCoyote_Trainwreck_Crunch.json",
+      "sha256": "e6718e798d738643110effd50e76649b9f40814f7b9dfb7af6006bd5eb435e4e",
+      "semantic_sha256": "4ec419bb0e00bf60ebd6963499bdc7e3a1d1abb96852c85eddef0bd614f193f3",
+      "size": 155017,
+      "inputs": 1
+    },
+    {
+      "id": "TL041",
+      "label": "Fender Bassman JC",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/Fender_Bassman_JC.json",
+      "sha256": "4f97e3a279033c426377d81b5f2795db821cc3a0a0aa4556c64682a2fd267cf5",
+      "semantic_sha256": "35c8d5230ae7b428a898158bb1ad8ec3365b87127e73a73ac3ad5297afe3c22d",
+      "size": 155290,
+      "inputs": 2
+    },
+    {
+      "id": "TL042",
+      "label": "Filmosound with cab",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/Filmosound_with_cab.json",
+      "sha256": "6e440f8e7cec7aabfb0dc4e6d86fb81961bae0d672b1e85458049b6e1ddb662a",
+      "semantic_sha256": "2b4da929a68568c140661e27e36e5491cec17fcb3894babc730c9924fa46573f",
+      "size": 155560,
+      "inputs": 1
+    },
+    {
+      "id": "TL043",
+      "label": "Gibson EH-185",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/Gibson_EH-185.json",
+      "sha256": "ae2ed61e0a2ffb09d8a60c380b6efc4560c3a49a6bca02e03d9469c65543cbe9",
+      "semantic_sha256": "2837c78f5d5393808afac5ef894454b6598fd6965a793fb9acf0c63c2c06e0b5",
+      "size": 155466,
+      "inputs": 2
+    },
+    {
+      "id": "TL044",
+      "label": "H&KBS200FL CLEAN EdoardoNapoli",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/H&KBS200FL_CLEAN_EdoardoNapoli.json",
+      "sha256": "4d17b5ac7b3e9a0e3a9530f077650ea377ec88c751e441af5ea344ad8369e928",
+      "semantic_sha256": "13912dd5f472221b81ffc6f62cc4f5e4ff9ccd0c1182f713509d9dd4a42f7a88",
+      "size": 150852,
+      "inputs": 1
+    },
+    {
+      "id": "TL045",
+      "label": "H&KBS200FL LEAD EdoardoNapoli",
+      "group": "AmpPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack3/H&KBS200FL_LEAD_EdoardoNapoli.json",
+      "sha256": "18b9fd2988e425a516fde33c7cc2d6bb965da55d538d5947bbf46b0c565ee105",
+      "semantic_sha256": "1841c93dec0241ca3f18b2134f2c1dfb5fbf332c8d858b0ef0edbb339d8fbe87",
+      "size": 150926,
+      "inputs": 1
+    },
+    {
+      "id": "TL046",
+      "label": "BigMuff V6 T3 S5",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/BigMuff_V6_T3_S5.json",
+      "sha256": "9417c6cb4993d48734595d7e813cd202ff381a17fa5852faed339983c7233a4a",
+      "semantic_sha256": "7da06616cb8b131cfbf12f33b956b8b5def124bde1592c2014e18e010e8b0b87",
+      "size": 160001,
+      "inputs": 1
+    },
+    {
+      "id": "TL047",
+      "label": "BigMuff V6 T6 S9",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/BigMuff_V6_T6_S9.json",
+      "sha256": "0232d17c0d030f793ac7c25261d6113dfc6f0d9a256c44d9ae22e0062841e092",
+      "semantic_sha256": "7c641786433f3df393122b84a073b893e25783bbb2a37fea060811cd54cc776e",
+      "size": 159696,
+      "inputs": 1
+    },
+    {
+      "id": "TL048",
+      "label": "DC3 Ge G10 T6 L9",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/DC3_Ge_G10_T6_L9.json",
+      "sha256": "789d676e9e9f6f28d9051b0ff10e296f6ef7d204f8896b1ec03f7bc22db2dc94",
+      "semantic_sha256": "deb6e8b48014ff73b20137d6bcaf0fdffaa5c437b152b2ab76d6ad24c44b6fdf",
+      "size": 158433,
+      "inputs": 1
+    },
+    {
+      "id": "TL049",
+      "label": "DC3 Ge G7 T5 L10",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/DC3_Ge_G7_T5_L10.json",
+      "sha256": "19c6a8078dc62f7987dd301291827ac3150d552a8b4e62286a880dcc35bc610e",
+      "semantic_sha256": "63692107dec524684a4b5423d8503240a840bc23ea352a290783c808240bc9e8",
+      "size": 160780,
+      "inputs": 1
+    },
+    {
+      "id": "TL050",
+      "label": "DC3 Si G10 T6 L9",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/DC3_Si_G10_T6_L9.json",
+      "sha256": "ff979c49bd9b332fb1294681b2a07ab1a73c8c789f93fa05a7f87fb3262a5fef",
+      "semantic_sha256": "114b717cfd20a29d898452fe87e263df2f33282901d17edc82b4cbe5fa35f217",
+      "size": 161417,
+      "inputs": 1
+    },
+    {
+      "id": "TL051",
+      "label": "Klone Ge G4 T5 O6",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/Klone_Ge_G4_T5_O6.json",
+      "sha256": "3d615afb7c17945b8ee12a8120a57ff4a811978ada8da7d6e22265802e3a3555",
+      "semantic_sha256": "b3ce57c4f2134104e56418d669287ef3b5c56f5a237b705e51186ac339a19ea6",
+      "size": 160800,
+      "inputs": 1
+    },
+    {
+      "id": "TL052",
+      "label": "Klone Ge G5 T8 O7",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/Klone_Ge_G5_T8_O7.json",
+      "sha256": "16a05bba09d8a98662f56750a6e93424809649c204a5afb4164ff5c6e48a5d04",
+      "semantic_sha256": "e3e88be4c65cf1b9beb969da305e18dc11b487d59d2735693a26c0be9bea8ffa",
+      "size": 162976,
+      "inputs": 1
+    },
+    {
+      "id": "TL053",
+      "label": "Klone Ge G9 T8 O6",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/Klone_Ge_G9_T8_O6.json",
+      "sha256": "513a8a91ecbb06797ffe7683404ceadf3189abe24b3c722d2e30ad4e71eceb7c",
+      "semantic_sha256": "d312f9d2cfdea01a919458cbead2f242eb6c9919c2d037186c31c554905a66eb",
+      "size": 160425,
+      "inputs": 1
+    },
+    {
+      "id": "TL054",
+      "label": "Klone SiGe G6 T5 O7",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/Klone_SiGe_G6_T5_O7.json",
+      "sha256": "4262bc1aa51699b35ec57807e5c822c7c2bc6603db4fab96bcded56855ec6763",
+      "semantic_sha256": "a04676d9611fbccc2f3471c0b8f8da45f594efc71bbdf96fa189c0c26d8067f9",
+      "size": 162829,
+      "inputs": 1
+    },
+    {
+      "id": "TL055",
+      "label": "Klone SiGe G9 T8 O6",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/Klone_SiGe_G9_T8_O6.json",
+      "sha256": "37c58edaf1ba22249234d680239b62bba88332c2f8cd0f16851215ea4d350158",
+      "semantic_sha256": "e5e9a6c46f2be3dc80d35eeb531665f645174e9e777e6a515d011d57017d69a8",
+      "size": 160392,
+      "inputs": 1
+    },
+    {
+      "id": "TL056",
+      "label": "TeaFuzz Max",
+      "group": "Keiths_DIY_Pedals",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/Keiths_DIY_Pedals/TeaFuzz_Max.json",
+      "sha256": "93b8596ccaa6a601cb680f460d71eef3467e1bb0b88956c7d15943e01f0ac557",
+      "semantic_sha256": "32a69d259d6bb9139508d9ef2bc98c19bf2cd90afdc39b47eff5fb1cb6e608a1",
+      "size": 155060,
+      "inputs": 1
+    },
+    {
+      "id": "TL057",
+      "label": "BassAmp GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/BassAmp_GainKnob.json",
+      "sha256": "342671bbb2ed4d13d467025f7fd798db986ab969c223d450709f08e4c68af63d",
+      "semantic_sha256": "9b6bf14ed55c97dd6cc77ab9e7bf75da434f014db3de62868876522a0863128c",
+      "size": 154991,
+      "inputs": 2
+    },
+    {
+      "id": "TL058",
+      "label": "Bass Clean GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/Bass_Clean_GainKnob.json",
+      "sha256": "d3e392c570cdee6b280ac3cb005bf228bba5ba0b18cfa7b3eabc7634faa6ce28",
+      "semantic_sha256": "5a2ba8051b3f341bd9bcef0c24b97e39cd9c9b3006d20ded025b23c8b71d7e57",
+      "size": 161983,
+      "inputs": 2
+    },
+    {
+      "id": "TL059",
+      "label": "Bass Dirt GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/Bass_Dirt_GainKnob.json",
+      "sha256": "83042ff573d3d8e934148d3ca510accc9d10a2a2ee8eae51c57c9d410b81bc22",
+      "semantic_sha256": "5a6ec31e9490f0ce27ff2945917731d6bbefb1a53d4272cf25dd35b92d8ffbae",
+      "size": 158586,
+      "inputs": 2
+    },
+    {
+      "id": "TL060",
+      "label": "Bass Rack GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/Bass_Rack_GainKnob.json",
+      "sha256": "c6f428c6b0a2c4e8e54aac5187ff6ccf4ba757b66ced91e6de89f705ac2b8924",
+      "semantic_sha256": "6cfbcbb27d6cf659413dffdef1fe650311ec97b3093fbcd3ddf3c48e18c13766",
+      "size": 155350,
+      "inputs": 2
+    },
+    {
+      "id": "TL061",
+      "label": "Djent Amp GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/Djent_Amp_GainKnob.json",
+      "sha256": "f6e0c48d2eeecf0f34b7fd61958e4bb9b197c270fdcaac171de6ff6d79c190da",
+      "semantic_sha256": "3937dedf8dfb42c3259b4ab38d87ac1a530dee51251315905697db7a4db98fa3",
+      "size": 161732,
+      "inputs": 2
+    },
+    {
+      "id": "TL062",
+      "label": "PRS-Archon Flat GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/PRS-Archon_Flat_GainKnob.json",
+      "sha256": "ef4a6420820556162d61da997b7de2e2bdde855d1419fad66c31660f219c8573",
+      "semantic_sha256": "444342ea09f93499f1794332966e69ca5b7357db56dc9a9ca14975fd22e3adc9",
+      "size": 161275,
+      "inputs": 2
+    },
+    {
+      "id": "TL063",
+      "label": "PRS Archon Camo-flat GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/PRS_Archon_Camo-flat_GainKnob.json",
+      "sha256": "8ede1595ae2d3dac66d1d740d233760056d52465acf6e943fb89ec07c2655cc6",
+      "semantic_sha256": "06ee44561412e2b68db2fc55798e2431d39b0a78b091f0bcb1021ed2961d8410",
+      "size": 160441,
+      "inputs": 2
+    },
+    {
+      "id": "TL064",
+      "label": "SLO Clean GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/SLO_Clean_GainKnob.json",
+      "sha256": "8ff6ce2e6744a4bf4f16c60a1e038425da04bb7efa8eae633b34f5d66dcba2fe",
+      "semantic_sha256": "92ea3a389e0a68c6958c932b321b81e16649bde53b57c0165b9ecc4981e466ca",
+      "size": 163985,
+      "inputs": 2
+    },
+    {
+      "id": "TL065",
+      "label": "SLO Crunch GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/SLO_Crunch_GainKnob.json",
+      "sha256": "0cb5d18558a6da8645f5f2317d1deabc94db1b31f600d7b5ea94c081d11dc41e",
+      "semantic_sha256": "97d7d0dbab1a4642526d4cb53bd70aeb21120b34aa395cbc3635ba93b9219ee8",
+      "size": 156127,
+      "inputs": 2
+    },
+    {
+      "id": "TL066",
+      "label": "SLO HighGain GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/SLO_HighGain_GainKnob.json",
+      "sha256": "93b7ce4e0544bcb1b14a092d9ffe20d0ff2ea489982c2b4deeba8ce2412a5a2d",
+      "semantic_sha256": "a173a0fdbe5c910bc6d025a44ead40d9a0fc6e75f01d908cb0d905d4d5ac8686",
+      "size": 158268,
+      "inputs": 2
+    },
+    {
+      "id": "TL067",
+      "label": "recClean GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/recClean_GainKnob.json",
+      "sha256": "467a3cf2e5d7fe78cf41736a3f8fc296c9306240f5bfa16b86071b069fa1401f",
+      "semantic_sha256": "9283bb651fa700263fe462496b1a75eb751fe057565b14c585c245d0cfe0aa64",
+      "size": 160669,
+      "inputs": 2
+    },
+    {
+      "id": "TL068",
+      "label": "recModern GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/recModern_GainKnob.json",
+      "sha256": "1390456e1856142ea8f0070e3641690e5a3f36e24eb0420d84891f10ccd7cfc1",
+      "semantic_sha256": "2b2e9e3687cc180373663f02e6a41d5dd0a361c42ceb9c041b85184a5321f0fd",
+      "size": 156364,
+      "inputs": 2
+    },
+    {
+      "id": "TL069",
+      "label": "recVintage GainKnob",
+      "group": "MetalAmpPack",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/MetalAmpPack/recVintage_GainKnob.json",
+      "sha256": "265b660c3dc56c46da31ae578dfd0c9d1910cd2c61861c818d95ce616d86d68a",
+      "semantic_sha256": "e5042bb88440cfbe74050b700ba5175328d399c862da244ce6eba824fb760413",
+      "size": 154076,
+      "inputs": 2
+    },
+    {
+      "id": "TL070",
+      "label": "Barber GC GainKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/Barber_GC_GainKnob.json",
+      "sha256": "d86870a9c72fc25d77e2919457b7779e9a999d6f140e345bc0ffa9bd3f9c22c8",
+      "semantic_sha256": "ebf130d4af73fbaa96eaa16b71cf8c4886cb088f595dc4a816a8683f09f0b8ea",
+      "size": 160274,
+      "inputs": 2
+    },
+    {
+      "id": "TL071",
+      "label": "Benson Chimera clone GainKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/Benson_Chimera_clone_GainKnob.json",
+      "sha256": "62965c1d45f9a8c2da295bf83387bee8ac0aec3b5b547f7a17b59633d3afc7d7",
+      "semantic_sha256": "9c17dd9aea9c65cebc3f3938a60bfaae754b708402abd0c4c774134bf623937a",
+      "size": 157736,
+      "inputs": 2
+    },
+    {
+      "id": "TL072",
+      "label": "Bogner EcstasyBlue GainKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/Bogner_EcstasyBlue_GainKnob.json",
+      "sha256": "a33d4e0c284b39d598778788f18e07f162c605a67f2017c82d0d190a370e006b",
+      "semantic_sha256": "8c22d4d7a00153d4b1471a7506655b75f698a328cd970f538442b72d8e791057",
+      "size": 157015,
+      "inputs": 2
+    },
+    {
+      "id": "TL073",
+      "label": "BossMT2 PedalHighGain",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/BossMT2_PedalHighGain.json",
+      "sha256": "e2509ee42ffe24ecb342d53414f108b8b565013cb0487db34cbd9a468076b00d",
+      "semantic_sha256": "2be35ccc13a3afaf2501eb9d9f3b8a49b936851ef0dc714458bb5868f1c802b7",
+      "size": 154491,
+      "inputs": 1
+    },
+    {
+      "id": "TL074",
+      "label": "FriedmanSmallBox GainKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/FriedmanSmallBox_GainKnob.json",
+      "sha256": "adc10103187f566221f785295b747c2a909c2cdb569c8554d22734c03fac60dd",
+      "semantic_sha256": "752b297bd4ba38bc0110b625503e22627d523ffc61700613163fdd2aa51a6b92",
+      "size": 156757,
+      "inputs": 2
+    },
+    {
+      "id": "TL075",
+      "label": "GoatPedal HighGain",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/GoatPedal_HighGain.json",
+      "sha256": "59fa576faa6a34aee8b8cc32a4a3c6bbf557dc572f4087473aca1410489466a1",
+      "semantic_sha256": "f025f3cd403df2bb7e28a88889ba9e2fd8ca38c4d13f4edf13705f8f56deb7fc",
+      "size": 153523,
+      "inputs": 1
+    },
+    {
+      "id": "TL076",
+      "label": "LittleBigMuff HighGainPedal",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/LittleBigMuff_HighGainPedal.json",
+      "sha256": "345bc8c7c410a17a3bce41d1517056b6784cd906085855b5ff5767d7a11a6346",
+      "semantic_sha256": "e35d8a012ea21cf73ba680d91df8db1f5b7ceddb2f0cc5593714852d3d6e146d",
+      "size": 155275,
+      "inputs": 1
+    },
+    {
+      "id": "TL077",
+      "label": "MXR78 pedal DistKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/MXR78_pedal_DistKnob.json",
+      "sha256": "290e9ca2e5e211f2beb61f66e0abaff9b12debaaf3191ae4b7688088cdefd7d6",
+      "semantic_sha256": "12e4f2adb4184eb29d5aaa6b56f15124e7d93cb68a19334a4c190a1d5cdf4667",
+      "size": 155652,
+      "inputs": 2
+    },
+    {
+      "id": "TL078",
+      "label": "Mooer CaliMkIV GainKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/Mooer_CaliMkIV_GainKnob.json",
+      "sha256": "d1454ae177a467e540d0f8d074c55a0f3eeff8eb451feb696d29a7c1b5124577",
+      "semantic_sha256": "f498c39c4045961ee9219f528c11697a9417dcbaba1a7d4a405930c8e9c66225",
+      "size": 156956,
+      "inputs": 2
+    },
+    {
+      "id": "TL079",
+      "label": "PlexiBreed JTM pedal",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/PlexiBreed_JTM_pedal.json",
+      "sha256": "c7c409112d250f4ce24626885ff12d51497da929cf32601a295221b431f50c93",
+      "semantic_sha256": "f6a7d92e9a36a69864d3bbf6ef15b6a4624103a845540a62d3299a4ed5da3015",
+      "size": 153538,
+      "inputs": 1
+    },
+    {
+      "id": "TL080",
+      "label": "ProcoRatPedal HighGain",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/ProcoRatPedal_HighGain.json",
+      "sha256": "579a1cad407b6076a584c8e9031f361e8f0d818d6b83eeefd78b6bb1f6cde132",
+      "semantic_sha256": "fc8b4a54cef33832b2bec66dafd53cb6dcd6b13b1685b80760bd5132a8472f98",
+      "size": 155599,
+      "inputs": 1
+    },
+    {
+      "id": "TL081",
+      "label": "ProteinBlue pedal DriveKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/ProteinBlue_pedal_DriveKnob.json",
+      "sha256": "04f6ef75e3a0a70d2eee363e5ddf35ce288bc49fc49f75c662aa99ea03fc3bc9",
+      "semantic_sha256": "af146e2b4651f69996c4db19c8a2a788c9fcbfb5f19c8ed9aac24006ce57bbe5",
+      "size": 156597,
+      "inputs": 2
+    },
+    {
+      "id": "TL082",
+      "label": "ProteinGreen pedal DriveKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/ProteinGreen_pedal_DriveKnob.json",
+      "sha256": "6eeeb0133fa09c9a86e76a3d3785d48255143f11022a5e99f99b6ede30a03a7f",
+      "semantic_sha256": "f20963b1766fe503b9aeba6ea5908cc464c15be9a398dfbf5611584314aa9082",
+      "size": 157113,
+      "inputs": 2
+    },
+    {
+      "id": "TL083",
+      "label": "RevvG4 Red DriveKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/RevvG4_Red_DriveKnob.json",
+      "sha256": "b2ba973155e3328fc01349cc9e30a9c4e2fd2c88d8ab33d870cd0bef686596f2",
+      "semantic_sha256": "1b226221add768a2a5389902cc46a1a48206c5718d5d676be49c3d76f6c44807",
+      "size": 156318,
+      "inputs": 2
+    },
+    {
+      "id": "TL084",
+      "label": "RockmanAcoustic Pedal",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/RockmanAcoustic_Pedal.json",
+      "sha256": "a902257c86d11a142c421461caeb7b71f7e390e55eff47bbecd2320be2e5fb56",
+      "semantic_sha256": "691c6517d44c401be2290a010015bd99e4aa3d359382b9a0066ddae529b85840",
+      "size": 154049,
+      "inputs": 1
+    },
+    {
+      "id": "TL085",
+      "label": "Supro Bold DriveKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/Supro_Bold_DriveKnob.json",
+      "sha256": "6609642087228c970604cb1565453397a117cbfe710d494e6dfe0bf9a0634e3f",
+      "semantic_sha256": "dc734b8b3b49e65f3ab4d283ac11cf391e1ea510efdecc704059231166472c0d",
+      "size": 159800,
+      "inputs": 2
+    },
+    {
+      "id": "TL086",
+      "label": "SweetCream pedal GainKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/SweetCream_pedal_GainKnob.json",
+      "sha256": "a97c19f101101cdfa7a8242675f04234dacd3f649ee3263425482acc29297e1c",
+      "semantic_sha256": "100523d7332e22119eb0874d8aec97303b2fe57ffea21bfab6a8a0b2383cf160",
+      "size": 154861,
+      "inputs": 1
+    },
+    {
+      "id": "TL087",
+      "label": "TS9 DriveKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/TS9_DriveKnob.json",
+      "sha256": "d74385a21d3507152e0ba3069c427b0aa8b36344e408f7d2a77f398a3ab638ed",
+      "semantic_sha256": "5e424ec49cd0ee6d49d3a122de68321587d561095b49b6d8997cf74bc7c2c6f9",
+      "size": 166440,
+      "inputs": 2
+    },
+    {
+      "id": "TL088",
+      "label": "TS9 HighDrive",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/TS9_HighDrive.json",
+      "sha256": "f4b49fa089e148f492f2dad42a6597a56068b8ea68f1aee60a7a73ad8d4e36ea",
+      "semantic_sha256": "83454dd82aee18cffc92f0f9b16bfdd036154d98638e00dcd655c9ba42d3d260",
+      "size": 154918,
+      "inputs": 1
+    },
+    {
+      "id": "TL089",
+      "label": "UA RubyKC BoostKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/UA_RubyKC_BoostKnob.json",
+      "sha256": "c1ad36ebbf2489b4318506730f7c1543fbe9e8f114d5bcde352c4740e0798ffb",
+      "semantic_sha256": "1a7df2344db7b05ab19cd0234fe9d137b3dc65d9d3b3a7d0402c0732bde232bc",
+      "size": 159733,
+      "inputs": 2
+    },
+    {
+      "id": "TL090",
+      "label": "Victory CountessOD GainKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/Victory_CountessOD_GainKnob.json",
+      "sha256": "fb3fbd4c9e08229414a49b84cc02538dd2e5d27e8c8819387fd2042cfda411fa",
+      "semantic_sha256": "1d514c1887c6ccb2a07dd6a30d712aa9b06a43b7e9835b21618ff15dc9600bf6",
+      "size": 155973,
+      "inputs": 2
+    },
+    {
+      "id": "TL091",
+      "label": "XComp Pedal",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/XComp_Pedal.json",
+      "sha256": "ac5af9205e35bc118ba9fb812d3c268f2231376dcce4107124dd6515c5ad2325",
+      "semantic_sha256": "8c8aa2470b2c9596b31a8a224788bb1411a06a8c031c2b6a3751461b4e967e86",
+      "size": 157913,
+      "inputs": 1
+    },
+    {
+      "id": "TL092",
+      "label": "XoticBB pedal GainKnob",
+      "group": "PedalPack1",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack1/XoticBB_pedal_GainKnob.json",
+      "sha256": "18ce65905ca3573a2e780adaa8f66c03ce75b35d7d99d421a5949a4ab1427588",
+      "semantic_sha256": "a1a847acc183c4e3fcfee6df45a1420db2c98ad08b6195615f58b29e960dc7f2",
+      "size": 156155,
+      "inputs": 2
+    },
+    {
+      "id": "TL093",
+      "label": "1981 DistortionPedal Knob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/1981_DistortionPedal_Knob.json",
+      "sha256": "163c8a6c5fb24ffc3273988903df1980d3ddfb69ecb9bf7335d1355c427547ec",
+      "semantic_sha256": "7bd8a0c9d482204ea048c37d95eb4d21fbada1075b576897b454acfdf06ed508",
+      "size": 157023,
+      "inputs": 2
+    },
+    {
+      "id": "TL094",
+      "label": "BSIAB II KitPedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/BSIAB_II_KitPedal_GainKnob.json",
+      "sha256": "092c8dcabfd22c27a49872cb108e1423017305f256f752bf77f06a6adb66029b",
+      "semantic_sha256": "c355bf5340f56dee2bd1f87bf5c4f3c75e0c21185744a7118813d1460eafd5ec",
+      "size": 155341,
+      "inputs": 2
+    },
+    {
+      "id": "TL095",
+      "label": "BarberDD Pedal DriveKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/BarberDD_Pedal_DriveKnob.json",
+      "sha256": "d80acb151d925f5b94aafe3c5b0f45f57996aa5aa4259be553a59e15cf951a03",
+      "semantic_sha256": "e65cc9cc454d98e69d6ec2c212da030aeef850089cf12fbb8435be9a8b24a665",
+      "size": 156277,
+      "inputs": 2
+    },
+    {
+      "id": "TL096",
+      "label": "BlueClipper Pedal Clone",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/BlueClipper_Pedal_Clone.json",
+      "sha256": "d5fc9ce27607628f29adbf6c2d9f677a671e35551f7b41eec481d2d6a40d1f7d",
+      "semantic_sha256": "cda51a626cd0d1cb4661166d69309bee9261ce495dd40b1c3d40a77a68db2369",
+      "size": 160041,
+      "inputs": 1
+    },
+    {
+      "id": "TL097",
+      "label": "Bogner XTC  Mini GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Bogner_XTC_ Mini_GainKnob.json",
+      "sha256": "4bceb131807828175640d76ac971fdf2151e7ad8a307ec31a9e3cf6ded6eaebd",
+      "semantic_sha256": "8a32121f0f3bb992bab7adf5e9c94aa420cc6ad4c3bc0726a85a04363aac675f",
+      "size": 157331,
+      "inputs": 2
+    },
+    {
+      "id": "TL098",
+      "label": "Broadcast Pedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Broadcast_Pedal_GainKnob.json",
+      "sha256": "137814555db844c2e27c01d30ec04e362bfc39cceff15c155dcd044cbbf26f31",
+      "semantic_sha256": "e9a08ae90ab5193f5eecac1866c7381f65f27f42ac299408fce0a1a7f7a57158",
+      "size": 157210,
+      "inputs": 2
+    },
+    {
+      "id": "TL099",
+      "label": "Colombo Plexi Knob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Colombo_Plexi_Knob.json",
+      "sha256": "d32c6de16908648b2a8582155bd6622a2ba7d8895fea41fbee25292dc93965cc",
+      "semantic_sha256": "bb39ac7e1abd4156db44a715481a92c18665ba751e51b4b000032bd1c9d7d8bb",
+      "size": 156903,
+      "inputs": 2
+    },
+    {
+      "id": "TL100",
+      "label": "Ethos TWE Pedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Ethos_TWE_Pedal_GainKnob.json",
+      "sha256": "2d23f738a06af0e7c61cfcff8f6c286e8d1bccbd07312c920557aadd76761498",
+      "semantic_sha256": "ba2fad12ee579a0645911e1ac560fcb1b25544df4a7e3d7465c8fcb1de08846d",
+      "size": 155774,
+      "inputs": 2
+    },
+    {
+      "id": "TL101",
+      "label": "FatGeneral Comp",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/FatGeneral_Comp.json",
+      "sha256": "ce1b4c299caa137ee635047f12984356466c9157b1019226c1e7b7107689f517",
+      "semantic_sha256": "ed5abb1f8ea20059e2835a503cb9a6f6205089264007ab12a58f5162053e7e4b",
+      "size": 151080,
+      "inputs": 1
+    },
+    {
+      "id": "TL102",
+      "label": "Friedman BEOD Pedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Friedman_BEOD_Pedal_GainKnob.json",
+      "sha256": "d23d0e009b6aef826ee15fe562b775a852ee1c1bfef387278f69bb9846e5fb74",
+      "semantic_sha256": "6664cccf0bf8c67eb419af5acb5d35c5fe4f767defebe38c20f6199d1f77c2e0",
+      "size": 156028,
+      "inputs": 2
+    },
+    {
+      "id": "TL103",
+      "label": "Guvnor Pedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Guvnor_Pedal_GainKnob.json",
+      "sha256": "92a3b8f01efaa217a8a4fad86eeba519c7ea4f4b0f7def97e0a86bdb5eb99cb7",
+      "semantic_sha256": "87da32c2a164621b739d869a4e50d73f350f08cd100b45aa03410386323ed2b7",
+      "size": 155778,
+      "inputs": 2
+    },
+    {
+      "id": "TL104",
+      "label": "Ibanez Mostortion Clone GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Ibanez_Mostortion_Clone_GainKnob.json",
+      "sha256": "5fdcfbcbf181eb32a6040a8d57f98d6d235796a9310644e8f1749f36ff223a31",
+      "semantic_sha256": "95f556a702740b661b7840ac799af3fdf36816f481c27fc163b38daffe53a790",
+      "size": 156432,
+      "inputs": 2
+    },
+    {
+      "id": "TL105",
+      "label": "JHS AT Pedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/JHS_AT_Pedal_GainKnob.json",
+      "sha256": "df16065b7e1b41b86243a4ddd8769a3e83810fac8b97539f6e7c3cb4c16f099f",
+      "semantic_sha256": "29bdd2235afbaf6d072cf782d7e7f36cb4998136fc849a2a8e38ed13333bb37d",
+      "size": 158362,
+      "inputs": 2
+    },
+    {
+      "id": "TL106",
+      "label": "Jeckyl and Hyde Distortion DriveKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Jeckyl_and_Hyde_Distortion_DriveKnob.json",
+      "sha256": "f586f5f0a0436c92e558a523792945427e5c5e7ab7543168ffb14ba80397dfd7",
+      "semantic_sha256": "dc3c036e46508cab7af7274f421984336afb55bcac720bc00339980b1dbbe507",
+      "size": 163012,
+      "inputs": 2
+    },
+    {
+      "id": "TL107",
+      "label": "Jekyl and Hyde OD DriveKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Jekyl_and_Hyde_OD_DriveKnob.json",
+      "sha256": "b8973c9116792a83dc93f7fc686e83c27aa94b6153981e8d72a216c697d66432",
+      "semantic_sha256": "46b352c60b8710fc1ea1651d13aaadaddc646a3ffde3ebf5000fdfc6232fe79b",
+      "size": 158537,
+      "inputs": 2
+    },
+    {
+      "id": "TL108",
+      "label": "Landgraff Pedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Landgraff_Pedal_GainKnob.json",
+      "sha256": "f436a570f4f6a42c605930121acffa6f4148e9c492eadbf61a3e7b2b8e260ab5",
+      "semantic_sha256": "bd94610b4af60839d0c8006a27925a6ba4651ee193427540c19424d0d23312c6",
+      "size": 160559,
+      "inputs": 2
+    },
+    {
+      "id": "TL109",
+      "label": "Lightspeed PedalClone GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Lightspeed_PedalClone_GainKnob.json",
+      "sha256": "abd886e9d8c1979f4d17c9e4ac2aaa36e88310a276f3f401e068dfd67033900a",
+      "semantic_sha256": "5d1ecb2aeadb3b12e8eba7ee60ca108a7a575c8a378df69918b57342af662a3f",
+      "size": 155023,
+      "inputs": 2
+    },
+    {
+      "id": "TL110",
+      "label": "PureSky Pedal",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/PureSky_Pedal.json",
+      "sha256": "cf72c8fd78e93c6c5d76ef6c14775319c97ea0cd538db3cd6e0dad315e11be1f",
+      "semantic_sha256": "0139850b317d2ac292074829c9c8b563f71d8eb26508086709e47a6a0534e558",
+      "size": 163960,
+      "inputs": 2
+    },
+    {
+      "id": "TL111",
+      "label": "PureSky Pedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/PureSky_Pedal_GainKnob.json",
+      "sha256": "c62ceba6f42c6f4655a09b378e62403ae6f4a715e0646b4591b109a8e7d5a409",
+      "semantic_sha256": "e26b97d26eaf999cb21064f202160d07265d9a22458fa79b6aa5b74bd1fa5bd0",
+      "size": 164509,
+      "inputs": 2
+    },
+    {
+      "id": "TL112",
+      "label": "RevvG3 Pedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/RevvG3_Pedal_GainKnob.json",
+      "sha256": "2a3ae7dfe160399f83165bec48f6ee9acc8018cf3235e7bcd3d57cea6b809373",
+      "semantic_sha256": "a4f2176f071da79c4b2038c2ed245592c2b22a3ffe76d834c94814201a202960",
+      "size": 155339,
+      "inputs": 2
+    },
+    {
+      "id": "TL113",
+      "label": "Tubeworks RealTube DriveKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/Tubeworks_RealTube_DriveKnob.json",
+      "sha256": "9bd40374f505436d3b6a04747442d16392849c0d5d637638aec5bb227c87c5ff",
+      "semantic_sha256": "9f2a79496f6ad01c00f315e54df128bd75fc9fe96c45f913d870a670db4a5b38",
+      "size": 157427,
+      "inputs": 2
+    },
+    {
+      "id": "TL114",
+      "label": "WildFire Pedal",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/WildFire_Pedal.json",
+      "sha256": "50e9242557b85d3717c4714108d0851f8126d07d35b40c0bcf2a98a94d95522b",
+      "semantic_sha256": "51e5e555f3692924a410985bc0d844cc16736436077b814229bb2639437fac09",
+      "size": 152871,
+      "inputs": 1
+    },
+    {
+      "id": "TL115",
+      "label": "WildFire Pedal GainKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/WildFire_Pedal_GainKnob.json",
+      "sha256": "0888306bbdb03b0ddb5553647783426e5ff7f038b000595e8e6a5546a8f2574a",
+      "semantic_sha256": "14a4e3fc6d9e9323d8a7702c0a70d04d5a631b65a73378c776e8f9b4a6c93a4f",
+      "size": 164895,
+      "inputs": 2
+    },
+    {
+      "id": "TL116",
+      "label": "ZenDrive BlackMagic DriveKnob",
+      "group": "PedalPack2",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack2/ZenDrive_BlackMagic_DriveKnob.json",
+      "sha256": "fd19e12a77f92984075ca1c251285727897b8ca6a48c62368b410e4b2ac5ccf2",
+      "semantic_sha256": "97c75c8e5069d60764850ef38f952fd041c82abeb4828fc29f0cbeedd521ffe1",
+      "size": 164843,
+      "inputs": 2
+    },
+    {
+      "id": "TL117",
+      "label": "AccessVirusB DistortionHard",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/AccessVirusB_DistortionHard.json",
+      "sha256": "d85d7ecf6d8da37dfabc3ba7d03a99a0afeaf4693d988b3b71e457750cf7ecaf",
+      "semantic_sha256": "9bc8cd5078c1c01e3556c0170aa9b3abdf28c28915a7a9a07661482042589e67",
+      "size": 161398,
+      "inputs": 1
+    },
+    {
+      "id": "TL118",
+      "label": "AguilarAgro-Bright Bass",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/AguilarAgro-Bright_Bass.json",
+      "sha256": "6d5bddfc53a1e6eb803d35f6b574934de84c00157892f714b7f16661c00057fa",
+      "semantic_sha256": "f9d1728ecd622561954b4b7d82b00c1804b2faeb729c6f76a439887a3db4b574",
+      "size": 161386,
+      "inputs": 1
+    },
+    {
+      "id": "TL119",
+      "label": "AguilarAgro-Dark Bass",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/AguilarAgro-Dark_Bass.json",
+      "sha256": "9f7411c300b4e783fd4fae0a6c7e4a36b2300c8f06aa96477581b854c1ac8122",
+      "semantic_sha256": "b95b24c2183d954620bdf175c6dcdc7976b819664a3f01148a5548d45b2d6370",
+      "size": 161006,
+      "inputs": 1
+    },
+    {
+      "id": "TL120",
+      "label": "AguilarAgro and B7KU-Behemoth Bass",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/AguilarAgro_and_B7KU-Behemoth_Bass.json",
+      "sha256": "7f01a37c4f5db670e683207ab17646d2d4d0e9b9c2b6a1c317bae964287b843a",
+      "semantic_sha256": "e17bf8da01f320256074cdc2a62917584f8504708ec1255442804bf9c7149fd6",
+      "size": 156233,
+      "inputs": 1
+    },
+    {
+      "id": "TL121",
+      "label": "BluesBreakerClone gainKnob",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/BluesBreakerClone_gainKnob.json",
+      "sha256": "88a5b5f624e34cd21f437fbb15f4ab930beb6aef486b2677e5ed7d6f53e12faa",
+      "semantic_sha256": "4b788d8d70a9f8c4a72d816d0da8795e009a69edbc14439c74b7d9d12a4c8688",
+      "size": 160953,
+      "inputs": 2
+    },
+    {
+      "id": "TL122",
+      "label": "PorkLoinPedal LowGain",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/PorkLoinPedal_LowGain.json",
+      "sha256": "c3ffbbb75cdba6e5605bbe66819a2eb01404e983e5dbc1140bbe4dd3192333a0",
+      "semantic_sha256": "09bd687fbf66da0c1fae4cb07aedf9ccdd4ea981422a543b86bcf9b271e15572",
+      "size": 160045,
+      "inputs": 1
+    },
+    {
+      "id": "TL123",
+      "label": "PrinceOfToneClone Boost Knob",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/PrinceOfToneClone_Boost_Knob.json",
+      "sha256": "4b16d4e936b22e6a777628f20ce965bdbf85c545efacab39bbdadcdcd77be67c",
+      "semantic_sha256": "4e1895d50a1827be7965ed35477e7e2fd85998fd899e5c1e7b3672dd9d0bfe92",
+      "size": 163261,
+      "inputs": 2
+    },
+    {
+      "id": "TL124",
+      "label": "PrinceOfToneClone Dist Knob",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/PrinceOfToneClone_Dist_Knob.json",
+      "sha256": "baf5baf77bf2a8b8a46b667eac98372451b1e3944e89f5a245a6ad8e3daadf0f",
+      "semantic_sha256": "f91567f36da6f6a67c3ba6005a1c716f8820837fe2998f8a698ce10bf93a1b1c",
+      "size": 163314,
+      "inputs": 2
+    },
+    {
+      "id": "TL125",
+      "label": "PrinceOfToneClone OD Knob",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/PrinceOfToneClone_OD_Knob.json",
+      "sha256": "c1d8e9e1583775b3c2a81d70c143e5be5d39e08696be1d8690c8c471f738d6a5",
+      "semantic_sha256": "5757ee47d51c47727cf882bad7c38d3460db7039dec7e276ba2a470c7fd13355",
+      "size": 162284,
+      "inputs": 2
+    },
+    {
+      "id": "TL126",
+      "label": "TRexMudhoney GainKnob",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/TRexMudhoney_GainKnob.json",
+      "sha256": "b3cf7f78939af6950f8fb5e997a88cdaa079227c33db0b9eeab19dfcad2e9661",
+      "semantic_sha256": "9c4fd22bfc683e72b826d27da1363f8605833b147cbcb1ceca2dfb7e4413ae6f",
+      "size": 162584,
+      "inputs": 2
+    },
+    {
+      "id": "TL127",
+      "label": "TRexMudhoney plus PorkLoin HighGain",
+      "group": "PedalPack3",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack3/TRexMudhoney_plus_PorkLoin_HighGain.json",
+      "sha256": "f6e88535a9ebeaf7f6f3a0da908001ae01f3c7010e5d2bc2c62ac8581b495813",
+      "semantic_sha256": "a6da0efeb336c27b78530755cd68a434e8d0c5a8ff3954b39483348d943a555b",
+      "size": 159430,
+      "inputs": 1
+    },
+    {
+      "id": "TL128",
+      "label": "BigMuffWicker on",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/BigMuffWicker_on.json",
+      "sha256": "2473ce3187e5e5d490b9ad3de4ebe806c82c50eef439bf06fa257ae2ce6ab1c0",
+      "semantic_sha256": "15860847901c77cbf6e8b328a9cbcb5f9e422fab68da09fb0567bcacf663a3e2",
+      "size": 158657,
+      "inputs": 1
+    },
+    {
+      "id": "TL129",
+      "label": "DODAmericanMetal",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DODAmericanMetal.json",
+      "sha256": "4917ad44fea15bb356c623f1bd9719d364fe3e5cc96e48230fbc4b972c33bc91",
+      "semantic_sha256": "9ac33f53516b582d17f0f52e3c99516cb41e03fd39bc99df33792582f185fa9c",
+      "size": 157608,
+      "inputs": 1
+    },
+    {
+      "id": "TL130",
+      "label": "DODGrunge",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DODGrunge.json",
+      "sha256": "ad87f6853df4504e7dd9f59682c5abdc20af4a3b1d3eb997ce63f5b57160b707",
+      "semantic_sha256": "bc851ba754237c47d231b53b7882f429625b50315b84b31e80e8d04fa808e466",
+      "size": 155984,
+      "inputs": 1
+    },
+    {
+      "id": "TL131",
+      "label": "DOD AmericanMetalEQ Knob",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DOD_AmericanMetalEQ_Knob.json",
+      "sha256": "ab0855106f2c30cf549169162add62d7abe5f2f9472eae76c920b083fc90d6cd",
+      "semantic_sha256": "4d2ab8eed47e5688dc438af63fb29143a2d0f72d85495b728fbf94507c36f4b7",
+      "size": 161891,
+      "inputs": 2
+    },
+    {
+      "id": "TL132",
+      "label": "DOD AmericanMetal GainKnob",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DOD_AmericanMetal_GainKnob.json",
+      "sha256": "4e99beff1e81c012c7a9c1446b13dd20430137b8886f8157ef258a5f7960e583",
+      "semantic_sha256": "35fcecdbf6e621ca82f863fb8fb157fffc7a870e0354260ae13fa5de54fe8ba5",
+      "size": 164522,
+      "inputs": 2
+    },
+    {
+      "id": "TL133",
+      "label": "DOD Grunge GainKnob",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DOD_Grunge_GainKnob.json",
+      "sha256": "b97b0a6e6592de58638f325f098c4d4566d1c7bb925ea88ff26805afa11c0ebe",
+      "semantic_sha256": "9c5b72828f64c81236230d81e61db88384ea2922ab180075fe1372dd14033b54",
+      "size": 163361,
+      "inputs": 2
+    },
+    {
+      "id": "TL134",
+      "label": "DarkglassB7KUltra EdoardoNapoli",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DarkglassB7KUltra_EdoardoNapoli.json",
+      "sha256": "a58008052e5442dca1490534844e85bfb0e541dc3f6cc5a240557810f63f38a5",
+      "semantic_sha256": "4ce6b2eabe46ba9b955696336caf9896d9e6eee9fb9c9ee7696b03d946b69187",
+      "size": 156096,
+      "inputs": 1
+    },
+    {
+      "id": "TL135",
+      "label": "DigitechDF-7 BigMuff",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DigitechDF-7_BigMuff.json",
+      "sha256": "521e01d6ff0886eb9badec00ad90b1e01efa779a14ea102edf8a3b12a36dec84",
+      "semantic_sha256": "9876a80f26fbba8c08545313d8931df43d3a3c9dd078da567cb4b0fa8914ea1a",
+      "size": 154073,
+      "inputs": 1
+    },
+    {
+      "id": "TL136",
+      "label": "DigitechDF-7 DOD250",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DigitechDF-7_DOD250.json",
+      "sha256": "a95a5b51e917c28b94b1588581dead3d5067168fb736a30a51bddd3ae65a5f8d",
+      "semantic_sha256": "e52971550c91a7703d15dc25ff0cb83e493e39af490a8e8977f86de04bd1c0cc",
+      "size": 151828,
+      "inputs": 1
+    },
+    {
+      "id": "TL137",
+      "label": "DigitechDF-7 DS1",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DigitechDF-7_DS1.json",
+      "sha256": "cbb1593dfb6de375890b6a1d774591a0e79879bd8b59bfc7b1f869f993f451dd",
+      "semantic_sha256": "2dbc68edecaed4c0967a7402979703cbda2ad3a3cf64957c47ad33d17ebf9181",
+      "size": 151901,
+      "inputs": 1
+    },
+    {
+      "id": "TL138",
+      "label": "DigitechDF-7 MT2",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DigitechDF-7_MT2.json",
+      "sha256": "2aa446ab0a5f54fa8d4e5140f5e016a60b85f20da31e38c6011434c37fdfb237",
+      "semantic_sha256": "d8a009a9103650544b7994f2814a02907efdfa0c4efe7d16f3a46082994fb2a0",
+      "size": 151098,
+      "inputs": 1
+    },
+    {
+      "id": "TL139",
+      "label": "DigitechDF-7 MetalMaster",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DigitechDF-7_MetalMaster.json",
+      "sha256": "8b9a1907d2ec67baca33f3d31b5c3646d5a7afd73a6e181c56e9036cc35c3059",
+      "semantic_sha256": "ccc8ed1cec91b39b535040ba2700f10782c8720662ed27f8931ee28a6d9fbf3b",
+      "size": 151020,
+      "inputs": 1
+    },
+    {
+      "id": "TL140",
+      "label": "DigitechDF-7 Rat",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DigitechDF-7_Rat.json",
+      "sha256": "cd5c0068ccb53096df2607472aeb82fae39facb6ffbfa90e88ca54b4f09f5493",
+      "semantic_sha256": "ddc3132c6a167762385e0778922a451f0526b5dc3ad0cf207ab8952dd0bb73e4",
+      "size": 153953,
+      "inputs": 1
+    },
+    {
+      "id": "TL141",
+      "label": "DigitechDF-7 TS9",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/DigitechDF-7_TS9.json",
+      "sha256": "a616fbbaf08ab881d7fe34a075a40787bd877d85d3cec9469b337048bf10ae4a",
+      "semantic_sha256": "d1483f9f29d57911217701fc2575bec1ce53f534369e24f17992f67e06742584",
+      "size": 157492,
+      "inputs": 1
+    },
+    {
+      "id": "TL142",
+      "label": "EffectrodeBlackbirdClassic",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/EffectrodeBlackbirdClassic.json",
+      "sha256": "c041b7be00bb29a27fd5629ffb7269d82b53f8736d33404c1e6c84e493f37062",
+      "semantic_sha256": "aedd6e6e4dfe42bc34e5833552fc1283dacbe41055e924fdace56b9e91b505c7",
+      "size": 150176,
+      "inputs": 1
+    },
+    {
+      "id": "TL143",
+      "label": "EffectrodeBlackbirdClean",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/EffectrodeBlackbirdClean.json",
+      "sha256": "243a6a7acc8c8bdd114bc9f4329814c8ab8d74f272d75bce06ca77641e9d73ec",
+      "semantic_sha256": "34187b3efa053958d773390658e3263b4cd7a4d7779e77d1803cb092f66ec239",
+      "size": 153111,
+      "inputs": 1
+    },
+    {
+      "id": "TL144",
+      "label": "EffectrodeBlackbirdCreamy",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/EffectrodeBlackbirdCreamy.json",
+      "sha256": "2b32c6c3a3acb0e7e4794fb3768374bf420ce14cda7cedd04e2527f9d61f8e7b",
+      "semantic_sha256": "29885dfa9643e553c3c36d0ac5166b1ed5106020d655f022dd377fdb9c6d4ade",
+      "size": 153585,
+      "inputs": 1
+    },
+    {
+      "id": "TL145",
+      "label": "EffectrodeBlackbirdCreamy GainKnob",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/EffectrodeBlackbirdCreamy_GainKnob.json",
+      "sha256": "eb81795db6b9c1b8d7478333f280053752d85e72991d05dd586a068b690acf0a",
+      "semantic_sha256": "81c77aaa45e929d0829bd48f96bd3c98f3b961e004f9c0a4124baa351f91e791",
+      "size": 164252,
+      "inputs": 2
+    },
+    {
+      "id": "TL146",
+      "label": "HustleDriveHP",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/HustleDriveHP.json",
+      "sha256": "420db83328a8eaa19aa683ec8a87e6518e1fd2f1801e642e224e5d74b2fd912c",
+      "semantic_sha256": "310b806b4cad523c40e714349bf86446c1693bf4e6856e8dc0cd6ecb984d67b1",
+      "size": 155582,
+      "inputs": 1
+    },
+    {
+      "id": "TL147",
+      "label": "HustleDriveHP Knob",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/HustleDriveHP_Knob.json",
+      "sha256": "2646f137ebdb513b262c4d132cbcf566bd6ddc3a76b5caf4db85b25b638f7e1b",
+      "semantic_sha256": "8977d77f7d2eed966b880e722616014e14ed04154faca60ed7ff4c8783d22dbc",
+      "size": 167519,
+      "inputs": 2
+    },
+    {
+      "id": "TL148",
+      "label": "HustleDriveLP",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/HustleDriveLP.json",
+      "sha256": "14aff31ef1d90c7f827b2046e518929cb7dc63f98dc5bff9cb673dd8407330bc",
+      "semantic_sha256": "a2cce7e993b6ab5020ba345fbec42a71d3c341687f598e2f56b6c9eae98b733e",
+      "size": 156951,
+      "inputs": 1
+    },
+    {
+      "id": "TL149",
+      "label": "HustleDriveLP Knob",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/HustleDriveLP_Knob.json",
+      "sha256": "d15f1d49654ca4e46cad30485b44aad161186f9d6525a3df3744338354444e94",
+      "semantic_sha256": "22fb3ea4814b2c2a14cd35e7bf3103c8a9e3dd8f87a87fcf27abad32a958adc6",
+      "size": 166553,
+      "inputs": 2
+    },
+    {
+      "id": "TL150",
+      "label": "Ibanez808TubeScreamer",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/Ibanez808TubeScreamer.json",
+      "sha256": "8874d0e582e41f04c2005c89184f27f8e175d8d8eb47278cda27f7140e820415",
+      "semantic_sha256": "c035af08cffa2fb1fae1ed7a1de962ce6ea948409bab035841af11b168e6c4a6",
+      "size": 153707,
+      "inputs": 1
+    },
+    {
+      "id": "TL151",
+      "label": "JoyoAmericanSound",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/JoyoAmericanSound.json",
+      "sha256": "57f41ac80fe31e02b133646cc7199ace148a30d4c661a0fa9ecf7c8f17c138e6",
+      "semantic_sha256": "652072265d59ef75b62036393d85a49e428300748b9ec40b0e4db421692b81fa",
+      "size": 152108,
+      "inputs": 1
+    },
+    {
+      "id": "TL152",
+      "label": "JoyoBritishSound",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/JoyoBritishSound.json",
+      "sha256": "5cc72a13ad4f34ae52f63be72d664c16a9d190a32464ea3c61fbea0ed68843cb",
+      "semantic_sha256": "2f4948223c42e19c8d7ccc72e0f333504ed15b330b03dbabf3191b6be47473b7",
+      "size": 154147,
+      "inputs": 1
+    },
+    {
+      "id": "TL153",
+      "label": "JoyoExtremeMetal",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/JoyoExtremeMetal.json",
+      "sha256": "92cdbf5165478b97454618946cec9be31cfe56fde65c9097aba51c54745105bd",
+      "semantic_sha256": "c98faa0fcf0c0d994fb4edd50447ee18bfee82e9c85856bdbfac042a8fe4ab8b",
+      "size": 156241,
+      "inputs": 1
+    },
+    {
+      "id": "TL154",
+      "label": "JoyoExtremeMetalBoostOn",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/JoyoExtremeMetalBoostOn.json",
+      "sha256": "ac50a1befd8249bfb3ac39921b76559957a088024f036d0cec13bb6f28ba6e10",
+      "semantic_sha256": "cc3ee23cb0389802933c00d308b4c2f444f1b40e9dca8d23878203dc7617e42f",
+      "size": 150883,
+      "inputs": 1
+    },
+    {
+      "id": "TL155",
+      "label": "RatsbaneStandardV1",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/RatsbaneStandardV1.json",
+      "sha256": "c89e0e9e67281f68fb5b8c6ccb52c8fd51b06df2974f1b21eea63177bd731083",
+      "semantic_sha256": "f65947fe2e93051b621e7db6a210c91e867c722f523e4e53f5fbf0deac9a6ec8",
+      "size": 159407,
+      "inputs": 1
+    },
+    {
+      "id": "TL156",
+      "label": "TS7 modified HotMode",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/TS7_modified_HotMode.json",
+      "sha256": "5d37cc1b09991edb72ee978eef8da3bbb5fc55dacbf8fd7352f79fbe89b30627",
+      "semantic_sha256": "32b373e0fb3af9cbc27885dcbe25f9b67cc95cd9c0a4437116e7799a2ca3cad4",
+      "size": 152632,
+      "inputs": 1
+    },
+    {
+      "id": "TL157",
+      "label": "TS7 modified TS9Mode",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/TS7_modified_TS9Mode.json",
+      "sha256": "f6dc64a550dcc87c238b2a6c6fc7cb4ad87acc03ce19823049f97737d34a6f95",
+      "semantic_sha256": "e4e4b0e17fa488af2b7f11be641cdfc0febd680e2e275ea12e90904fececf8c5",
+      "size": 152566,
+      "inputs": 1
+    },
+    {
+      "id": "TL158",
+      "label": "WamplerAceThirtyFullGain",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/WamplerAceThirtyFullGain.json",
+      "sha256": "0c4b3cea01efbcb8e9c0bc8f676d5a73c08f05242420b1e29455701fd3f90b20",
+      "semantic_sha256": "3ddb1dd5c0e38dc4a396a63ccd858655461cac85f66c56ad42615bed100ebf72",
+      "size": 152240,
+      "inputs": 1
+    },
+    {
+      "id": "TL159",
+      "label": "WamplerThirtySomething15BoostON",
+      "group": "PedalPack4",
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/PedalPack4/WamplerThirtySomething15BoostON.json",
+      "sha256": "2547362cae45b98ceecf9c77ebbfc40017cdf4db4ec2595dc1de29015c1d5976",
+      "semantic_sha256": "df299cf5d1d3b2b0c43f11025d21d40e4587bcd2486d47276d0f8229f19b006d",
+      "size": 151386,
+      "inputs": 1
+    },
+    {
+      "id": "TL160",
+      "label": "DS1 fromVideo",
+      "group": "Original",
+      "source": "tree",
+      "path": "Proteus/DS1_fromVideo.json",
+      "sha256": "58e647866048a9b4cab0fabfa22bcc8ac70eb31a17422f9760207cdddc90e347",
+      "semantic_sha256": "3daf64b540635fbcc04b89b9c4f67cadffeff575dc3af795e1ee86f3c7e5d6e4",
+      "size": 158261,
+      "inputs": 1
+    }
+  ],
+  "excluded": [
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/Baltimore Vintage Amp plugin- Crunch.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/Ethos_Clean.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/Ethos_High-Gain.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/Ethos_Low-Gain.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/Nux_Steel_Singer_pedal.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/box_vaxurator_more_pad_d3_t1030_v1130_epoch1600_20221010.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/box_vaxurator_more_pad_d3_t1030_v1130_epoch3000_20221010.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/box_vaxurator_more_pad_d3_t1030_v1130_epoch7000_20221010.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/mart_carlton_cd_diver_fat_drive_3_tone_3_3000epoch_20221010.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/mart_carlton_cd_diver_reg_drive_3_tone_3_3000epoch_20221010.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/ty-ranny_dumb_hunny_boost_off_gain_0500_tone_0300_level_1000.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/ty-ranny_dumb_hunny_boost_on_gain_0500_tone_0300_level_1000_epoch_3000_20221011.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/SmartPedal/zibane_8s0_mini_buzz_sustain05_tone01_level11_epoch3000_20221011.json",
+      "reason": "incompatible LSTM40 or invalid weights"
+    }
+  ],
+  "duplicates": [
+    {
+      "source": "Proteus_Tone_Packs.zip",
+      "path": "Proteus_Tone_Packs/AmpPack1/BluesJrAmp_VolKnob.json",
+      "semantic_sha256": "025e83b2397dac47abbc74f81b620289ab23aefc339860a9121391343811c0d2",
+      "same_as": {
+        "existing": "BluesJrAmp_VolKnob.json"
+      }
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/Proteus/Ethos_Lead_Channel.json",
+      "semantic_sha256": "156b5ffc4d039fa7936ba4e5de205a8f695a4399c3d4ee97d110f58f57ec3586",
+      "same_as": {
+        "model_id": "TL007"
+      }
+    },
+    {
+      "source": "Community_Video_Tones_Oct22_2022.zip",
+      "path": "Community_Video_Tones_Oct22_2022/Proteus/cali_0146.json",
+      "semantic_sha256": "f498c39c4045961ee9219f528c11697a9417dcbaba1a7d4a405930c8e9c66225",
+      "same_as": {
+        "model_id": "TL078"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/6505Plus_Red_DirectOut.json",
+      "semantic_sha256": "08baadfde8ee31b4e531dc3359f7126664d5069e49c9c346a05c492cd55e7d28",
+      "same_as": {
+        "model_id": "TL001"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/Barber_GC_GainKnob.json",
+      "semantic_sha256": "ebf130d4af73fbaa96eaa16b71cf8c4886cb088f595dc4a816a8683f09f0b8ea",
+      "same_as": {
+        "model_id": "TL070"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/Benson_Chimera_clone_GainKnob.json",
+      "semantic_sha256": "9c17dd9aea9c65cebc3f3938a60bfaae754b708402abd0c4c774134bf623937a",
+      "same_as": {
+        "model_id": "TL071"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/BlackstarHT40_AmpClean.json",
+      "semantic_sha256": "39a4cf56645e1374236afcc180936c753938aa1f989359d6a509d88f1124b43d",
+      "same_as": {
+        "model_id": "TL002"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/BlackstarHT40_AmpHighGain.json",
+      "semantic_sha256": "1f799090c4060eec1b350f555cc44f9e1629c986c07e87599cd8c6841ae0930b",
+      "same_as": {
+        "model_id": "TL003"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/BlackstarHT40_GainKnob_SM57mic.json",
+      "semantic_sha256": "6bdae8a9da2ad96d7f94a011559152a7d7351bc6f6e52b68dc39fd2e6a56a00b",
+      "same_as": {
+        "model_id": "TL004"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/BluesJrAmp_VolKnob.json",
+      "semantic_sha256": "025e83b2397dac47abbc74f81b620289ab23aefc339860a9121391343811c0d2",
+      "same_as": {
+        "existing": "BluesJrAmp_VolKnob.json"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/Bogner_EcstasyBlue_GainKnob.json",
+      "semantic_sha256": "8c22d4d7a00153d4b1471a7506655b75f698a328cd970f538442b72d8e791057",
+      "same_as": {
+        "model_id": "TL072"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/BossMT2_PedalHighGain.json",
+      "semantic_sha256": "2be35ccc13a3afaf2501eb9d9f3b8a49b936851ef0dc714458bb5868f1c802b7",
+      "same_as": {
+        "model_id": "TL073"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/DumbleKit_HighG_DirectOut.json",
+      "semantic_sha256": "7a4e9ecefe400c7c024a161b8d35a92b4ca2fdb86fe970cc12ab8005a56e74dc",
+      "same_as": {
+        "model_id": "TL005"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/DumbleKit_LowG_DirectOut.json",
+      "semantic_sha256": "da2f352f37ea34cc296819b00b1b61fd35ae63818f8036df1036ca889454b998",
+      "same_as": {
+        "model_id": "TL006"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/EthosLeadChan_GainKnob.json",
+      "semantic_sha256": "156b5ffc4d039fa7936ba4e5de205a8f695a4399c3d4ee97d110f58f57ec3586",
+      "same_as": {
+        "model_id": "TL007"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/FriedmanSmallBox_GainKnob.json",
+      "semantic_sha256": "752b297bd4ba38bc0110b625503e22627d523ffc61700613163fdd2aa51a6b92",
+      "same_as": {
+        "model_id": "TL074"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/GoatPedal_HighGain.json",
+      "semantic_sha256": "f025f3cd403df2bb7e28a88889ba9e2fd8ca38c4d13f4edf13705f8f56deb7fc",
+      "same_as": {
+        "model_id": "TL075"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/LittleBigMuff_HighGainPedal.json",
+      "semantic_sha256": "e35d8a012ea21cf73ba680d91df8db1f5b7ceddb2f0cc5593714852d3d6e146d",
+      "same_as": {
+        "model_id": "TL076"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/MXR78_pedal_DistKnob.json",
+      "semantic_sha256": "12e4f2adb4184eb29d5aaa6b56f15124e7d93cb68a19334a4c190a1d5cdf4667",
+      "same_as": {
+        "model_id": "TL077"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/MatchlessSC30_Ch1_DirectOut.json",
+      "semantic_sha256": "39f45a9ab2e2a2de1caa093e77a61ef869df51c9cacedfc6e4b54b29b5f62c4a",
+      "same_as": {
+        "model_id": "TL008"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/MesaIICplus_Drive8_5EQoff.json",
+      "semantic_sha256": "03233770920fc2d5fef864ec515e87e7476010940feb307de98be56854e19b6f",
+      "same_as": {
+        "model_id": "TL009"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/MesaMiniRec_HighGain_DirectOut.json",
+      "semantic_sha256": "a9ee97ed009e04bef8dcb9b9dd3afca9408547b344d93d86dd4b29c5fa7f42ef",
+      "same_as": {
+        "model_id": "TL010"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/Mesa_IICplus_DriveKnob_DirectOut.json",
+      "semantic_sha256": "9fe508c51273c23b7e0d30bf3868caa3a02c30854de84760622a29cf91482613",
+      "same_as": {
+        "model_id": "TL011"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/Mooer_CaliMkIV_GainKnob.json",
+      "semantic_sha256": "f498c39c4045961ee9219f528c11697a9417dcbaba1a7d4a405930c8e9c66225",
+      "same_as": {
+        "model_id": "TL078"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/PlexiBreed_JTM_pedal.json",
+      "semantic_sha256": "f6a7d92e9a36a69864d3bbf6ef15b6a4624103a845540a62d3299a4ed5da3015",
+      "same_as": {
+        "model_id": "TL079"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/PrincetonAmp_Clean.json",
+      "semantic_sha256": "e02b9a3f464d8fd74a2c7d8abc2672d9a103ef4a4f789e02179f9abe89c7fc63",
+      "same_as": {
+        "model_id": "TL012"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/ProcoRatPedal_HighGain.json",
+      "semantic_sha256": "fc8b4a54cef33832b2bec66dafd53cb6dcd6b13b1685b80760bd5132a8472f98",
+      "same_as": {
+        "model_id": "TL080"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/ProteinBlue_pedal_DriveKnob.json",
+      "semantic_sha256": "af146e2b4651f69996c4db19c8a2a788c9fcbfb5f19c8ed9aac24006ce57bbe5",
+      "same_as": {
+        "model_id": "TL081"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/ProteinGreen_pedal_DriveKnob.json",
+      "semantic_sha256": "f20963b1766fe503b9aeba6ea5908cc464c15be9a398dfbf5611584314aa9082",
+      "same_as": {
+        "model_id": "TL082"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/RevvG4_Red_DriveKnob.json",
+      "semantic_sha256": "1b226221add768a2a5389902cc46a1a48206c5718d5d676be49c3d76f6c44807",
+      "same_as": {
+        "model_id": "TL083"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/RockmanAcoustic_Pedal.json",
+      "semantic_sha256": "691c6517d44c401be2290a010015bd99e4aa3d359382b9a0066ddae529b85840",
+      "same_as": {
+        "model_id": "TL084"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/RockmanXPR_HighGain.json",
+      "semantic_sha256": "6c1931e4bac1d149ab37b6a5545336734dabab9ea0cc12bfe1af7a560f0dc17a",
+      "same_as": {
+        "model_id": "TL013"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/Splawn_OD_FractalFM3_HighGain.json",
+      "semantic_sha256": "35bcd8ce8ee86b3455a0f24f6967dd67c1dd8208e8a4e56547232ff37a3f223c",
+      "same_as": {
+        "model_id": "TL014"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/Supro_Bold_DriveKnob.json",
+      "semantic_sha256": "dc734b8b3b49e65f3ab4d283ac11cf391e1ea510efdecc704059231166472c0d",
+      "same_as": {
+        "model_id": "TL085"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/SweetCream_pedal_GainKnob.json",
+      "semantic_sha256": "100523d7332e22119eb0874d8aec97303b2fe57ffea21bfab6a8a0b2383cf160",
+      "same_as": {
+        "model_id": "TL086"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/TS9_DriveKnob.json",
+      "semantic_sha256": "5e424ec49cd0ee6d49d3a122de68321587d561095b49b6d8997cf74bc7c2c6f9",
+      "same_as": {
+        "model_id": "TL087"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/TS9_HighDrive.json",
+      "semantic_sha256": "83454dd82aee18cffc92f0f9b16bfdd036154d98638e00dcd655c9ba42d3d260",
+      "same_as": {
+        "model_id": "TL088"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/UA_RubyKC_BoostKnob.json",
+      "semantic_sha256": "1a7df2344db7b05ab19cd0234fe9d137b3dc65d9d3b3a7d0402c0732bde232bc",
+      "same_as": {
+        "model_id": "TL089"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/Victory_CountessOD_GainKnob.json",
+      "semantic_sha256": "1d514c1887c6ccb2a07dd6a30d712aa9b06a43b7e9835b21618ff15dc9600bf6",
+      "same_as": {
+        "model_id": "TL090"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/XComp_Pedal.json",
+      "semantic_sha256": "8c8aa2470b2c9596b31a8a224788bb1411a06a8c031c2b6a3751461b4e967e86",
+      "same_as": {
+        "model_id": "TL091"
+      }
+    },
+    {
+      "source": "Proteus_Tones.zip",
+      "path": "Proteus_Tones/XoticBB_pedal_GainKnob.json",
+      "semantic_sha256": "a1a847acc183c4e3fcfee6df45a1420db2c98ad08b6195615f58b29e960dc7f2",
+      "same_as": {
+        "model_id": "TL092"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/6505Plus_Red_DirectOut.json",
+      "semantic_sha256": "08baadfde8ee31b4e531dc3359f7126664d5069e49c9c346a05c492cd55e7d28",
+      "same_as": {
+        "model_id": "TL001"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/Barber_GC_GainKnob.json",
+      "semantic_sha256": "ebf130d4af73fbaa96eaa16b71cf8c4886cb088f595dc4a816a8683f09f0b8ea",
+      "same_as": {
+        "model_id": "TL070"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/Benson_Chimaira_pedal_GainKnob.json",
+      "semantic_sha256": "9c17dd9aea9c65cebc3f3938a60bfaae754b708402abd0c4c774134bf623937a",
+      "same_as": {
+        "model_id": "TL071"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/BlackstarHT40_AmpClean.json",
+      "semantic_sha256": "39a4cf56645e1374236afcc180936c753938aa1f989359d6a509d88f1124b43d",
+      "same_as": {
+        "model_id": "TL002"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/BlackstarHT40_AmpHighGain.json",
+      "semantic_sha256": "1f799090c4060eec1b350f555cc44f9e1629c986c07e87599cd8c6841ae0930b",
+      "same_as": {
+        "model_id": "TL003"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/BlackstarHT40_GainKnob_SM57mic.json",
+      "semantic_sha256": "6bdae8a9da2ad96d7f94a011559152a7d7351bc6f6e52b68dc39fd2e6a56a00b",
+      "same_as": {
+        "model_id": "TL004"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/BluesJrAmp_VolKnob.json",
+      "semantic_sha256": "025e83b2397dac47abbc74f81b620289ab23aefc339860a9121391343811c0d2",
+      "same_as": {
+        "existing": "BluesJrAmp_VolKnob.json"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/Bogner_EcstasyBlue_GainKnob.json",
+      "semantic_sha256": "8c22d4d7a00153d4b1471a7506655b75f698a328cd970f538442b72d8e791057",
+      "same_as": {
+        "model_id": "TL072"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/BossMT2_PedalHighGain.json",
+      "semantic_sha256": "2be35ccc13a3afaf2501eb9d9f3b8a49b936851ef0dc714458bb5868f1c802b7",
+      "same_as": {
+        "model_id": "TL073"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/DumbleKit_HighG_DirectOut.json",
+      "semantic_sha256": "7a4e9ecefe400c7c024a161b8d35a92b4ca2fdb86fe970cc12ab8005a56e74dc",
+      "same_as": {
+        "model_id": "TL005"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/DumbleKit_LowG_DirectOut.json",
+      "semantic_sha256": "da2f352f37ea34cc296819b00b1b61fd35ae63818f8036df1036ca889454b998",
+      "same_as": {
+        "model_id": "TL006"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/EthosLeadChan_GainKnob.json",
+      "semantic_sha256": "156b5ffc4d039fa7936ba4e5de205a8f695a4399c3d4ee97d110f58f57ec3586",
+      "same_as": {
+        "model_id": "TL007"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/FriedmanSmallBox_GainKnob.json",
+      "semantic_sha256": "752b297bd4ba38bc0110b625503e22627d523ffc61700613163fdd2aa51a6b92",
+      "same_as": {
+        "model_id": "TL074"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/GoatPedal_HighGain.json",
+      "semantic_sha256": "f025f3cd403df2bb7e28a88889ba9e2fd8ca38c4d13f4edf13705f8f56deb7fc",
+      "same_as": {
+        "model_id": "TL075"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/LittleBigMuff_HighGainPedal.json",
+      "semantic_sha256": "e35d8a012ea21cf73ba680d91df8db1f5b7ceddb2f0cc5593714852d3d6e146d",
+      "same_as": {
+        "model_id": "TL076"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/MXR78_pedal_DistKnob.json",
+      "semantic_sha256": "12e4f2adb4184eb29d5aaa6b56f15124e7d93cb68a19334a4c190a1d5cdf4667",
+      "same_as": {
+        "model_id": "TL077"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/MatchlessSC30_Ch1_DirectOut.json",
+      "semantic_sha256": "39f45a9ab2e2a2de1caa093e77a61ef869df51c9cacedfc6e4b54b29b5f62c4a",
+      "same_as": {
+        "model_id": "TL008"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/MesaIICplus_Drive8_5EQoff.json",
+      "semantic_sha256": "03233770920fc2d5fef864ec515e87e7476010940feb307de98be56854e19b6f",
+      "same_as": {
+        "model_id": "TL009"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/MesaMiniRec_HighGain_DirectOut.json",
+      "semantic_sha256": "a9ee97ed009e04bef8dcb9b9dd3afca9408547b344d93d86dd4b29c5fa7f42ef",
+      "same_as": {
+        "model_id": "TL010"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/Mesa_IICplus_DriveKnob_DirectOut.json",
+      "semantic_sha256": "9fe508c51273c23b7e0d30bf3868caa3a02c30854de84760622a29cf91482613",
+      "same_as": {
+        "model_id": "TL011"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/Mooer_CaliMkIV_GainKnob.json",
+      "semantic_sha256": "f498c39c4045961ee9219f528c11697a9417dcbaba1a7d4a405930c8e9c66225",
+      "same_as": {
+        "model_id": "TL078"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/PlexiBreed_JTM_pedal.json",
+      "semantic_sha256": "f6a7d92e9a36a69864d3bbf6ef15b6a4624103a845540a62d3299a4ed5da3015",
+      "same_as": {
+        "model_id": "TL079"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/PrincetonAmp_Clean.json",
+      "semantic_sha256": "e02b9a3f464d8fd74a2c7d8abc2672d9a103ef4a4f789e02179f9abe89c7fc63",
+      "same_as": {
+        "model_id": "TL012"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/ProcoRatPedal_HighGain.json",
+      "semantic_sha256": "fc8b4a54cef33832b2bec66dafd53cb6dcd6b13b1685b80760bd5132a8472f98",
+      "same_as": {
+        "model_id": "TL080"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/ProteinBlue_pedal_DriveKnob.json",
+      "semantic_sha256": "af146e2b4651f69996c4db19c8a2a788c9fcbfb5f19c8ed9aac24006ce57bbe5",
+      "same_as": {
+        "model_id": "TL081"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/ProteinGreen_pedal_DriveKnob.json",
+      "semantic_sha256": "f20963b1766fe503b9aeba6ea5908cc464c15be9a398dfbf5611584314aa9082",
+      "same_as": {
+        "model_id": "TL082"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/RevvG4_Red_DriveKnob.json",
+      "semantic_sha256": "1b226221add768a2a5389902cc46a1a48206c5718d5d676be49c3d76f6c44807",
+      "same_as": {
+        "model_id": "TL083"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/RockmanAcoustic_Pedal.json",
+      "semantic_sha256": "691c6517d44c401be2290a010015bd99e4aa3d359382b9a0066ddae529b85840",
+      "same_as": {
+        "model_id": "TL084"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/RockmanXPR_HighGain.json",
+      "semantic_sha256": "6c1931e4bac1d149ab37b6a5545336734dabab9ea0cc12bfe1af7a560f0dc17a",
+      "same_as": {
+        "model_id": "TL013"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/Splawn_OD_FractalFM3_HighGain.json",
+      "semantic_sha256": "35bcd8ce8ee86b3455a0f24f6967dd67c1dd8208e8a4e56547232ff37a3f223c",
+      "same_as": {
+        "model_id": "TL014"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/Supro_Bold_DriveKnob.json",
+      "semantic_sha256": "dc734b8b3b49e65f3ab4d283ac11cf391e1ea510efdecc704059231166472c0d",
+      "same_as": {
+        "model_id": "TL085"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/SweetCream_pedal_GainKnob.json",
+      "semantic_sha256": "100523d7332e22119eb0874d8aec97303b2fe57ffea21bfab6a8a0b2383cf160",
+      "same_as": {
+        "model_id": "TL086"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/TS9_DriveKnob.json",
+      "semantic_sha256": "5e424ec49cd0ee6d49d3a122de68321587d561095b49b6d8997cf74bc7c2c6f9",
+      "same_as": {
+        "model_id": "TL087"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/TS9_HighDrive.json",
+      "semantic_sha256": "83454dd82aee18cffc92f0f9b16bfdd036154d98638e00dcd655c9ba42d3d260",
+      "same_as": {
+        "model_id": "TL088"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/UA_RubyKC_BoostKnob.json",
+      "semantic_sha256": "1a7df2344db7b05ab19cd0234fe9d137b3dc65d9d3b3a7d0402c0732bde232bc",
+      "same_as": {
+        "model_id": "TL089"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/Victory_CountessOD_GainKnob.json",
+      "semantic_sha256": "1d514c1887c6ccb2a07dd6a30d712aa9b06a43b7e9835b21618ff15dc9600bf6",
+      "same_as": {
+        "model_id": "TL090"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/XComp_Pedal.json",
+      "semantic_sha256": "8c8aa2470b2c9596b31a8a224788bb1411a06a8c031c2b6a3751461b4e967e86",
+      "same_as": {
+        "model_id": "TL091"
+      }
+    },
+    {
+      "source": "tree",
+      "path": "Proteus/XoticBB_pedal_GainKnob.json",
+      "semantic_sha256": "a1a847acc183c4e3fcfee6df45a1420db2c98ad08b6195615f58b29e960dc7f2",
+      "same_as": {
+        "model_id": "TL092"
+      }
+    }
+  ],
+  "existing": [
+    {
+      "name": "BluesJrAmp_VolKnob.json",
+      "semantic_sha256": "025e83b2397dac47abbc74f81b620289ab23aefc339860a9121391343811c0d2"
+    },
+    {
+      "name": "MesaRecMini_ModernChannel_GainKnob.json",
+      "semantic_sha256": "2c50b12c4f8281368a60bf95ab3c449f46e76d3445cf189bc7b759f35426ddcc"
+    },
+    {
+      "name": "TS9_DriveKnob.json",
+      "semantic_sha256": "4fb0cb254a2f055d6738020c2873bd4c5668c53f3c0362564d629729a553f38b"
+    }
+  ],
+  "totals": {
+    "source_entries": 252,
+    "existing": 3,
+    "added": 160,
+    "duplicates": 79,
+    "excluded": 13
+  }
+}

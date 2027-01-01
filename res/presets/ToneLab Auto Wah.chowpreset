@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Preset name="オートワウ（入力反応）" plugin="Guitar Tone Lab" vendor="Tone Lab" category="ワウ" version="1.3.1">
+  <proc_chain state_plugin_version="1.3.1">
+    <Crying_Child>
+      <Parameters x_pos="0.35" y_pos="0.26">
+        <PARAM id="attack" value="2.0" />
+        <PARAM id="control_freq" value="0.35" />
+        <PARAM id="depth" value="0.65" />
+        <PARAM id="direct_control" value="0.0" />
+        <PARAM id="on_off" value="1.0" />
+        <PARAM id="release" value="75.0" />
+      </Parameters>
+      <port_0 connection_0="-1" connection_end_0="0" />
+    </Crying_Child>
+    <Input>
+      <Parameters x_pos="0.005" y_pos="0.28">
+        <PARAM id="on_off" value="1.0" />
+      </Parameters>
+      <port_0 connection_0="0" connection_end_0="0" />
+    </Input>
+    <Output>
+      <Parameters x_pos="0.86" y_pos="0.28">
+        <PARAM id="on_off" value="1.0" />
+      </Parameters>
+    </Output>
+  </proc_chain>
+</Preset>

@@ -1,0 +1,374 @@
+{
+  "url": "https://github.com/Chowdhury-DSP/BYOD.git",
+  "commit": "1cf22b6ac802b9dc33cfc9f8dd6af5b3c3e40bc9",
+  "license": "GPL-3.0",
+  "submodules": {
+    "modules/JUCE": "a8ae6edda6d3be78a139ec5e429dc57ef047e82a",
+    "modules/RTNeural": "04cb333bc4b174760958a77c7ce076eae38fe8e4",
+    "modules/RTNeural/modules/xsimd": "a00c81f7b9e808a42aedcf7da2fbb1f9a636da34",
+    "modules/chowdsp_utils": "34db5bd24adace1771c0e734ced13dc5624295ff",
+    "modules/chowdsp_wdf": "7a3c85e47346af7765c23c8855b032f6c0bcdedb",
+    "modules/clap-juce-extensions": "f417137a5132dfe9274a926a4f21dfc56e363d5d",
+    "modules/clap-juce-extensions/clap-libs/clap": "e292447bd0dbb265ef091178bfed9e29617ebb5b",
+    "modules/clap-juce-extensions/clap-libs/clap-helpers": "8626fdfb0921a070ac2f6aff35b61ea338cf555b",
+    "modules/ea_variant": "3fce49cfca50ba3b05026d41ffc4911a8e653378",
+    "modules/magic_enum": "1b1194bcd5e0f62047a43161689bae593b12e607",
+    "modules/math_approx": "0c68d4d17242d707ba07fa7f1901692b7ed72d58",
+    "modules/melatonin_perfetto": "3961e6f8bc7898344c043f7abe2ecb52701b2e18",
+    "modules/sst-cpputils": "5bdc7f885a96e93e8fdf929f5464058ade3384a3"
+  },
+  "modules": [
+    {
+      "name": "Bass Face",
+      "factory": "BassFace",
+      "category": "Drive"
+    },
+    {
+      "name": "Blonde Drive",
+      "factory": "BlondeDrive",
+      "category": "Drive"
+    },
+    {
+      "name": "Centaur",
+      "factory": "Centaur",
+      "category": "Drive"
+    },
+    {
+      "name": "Diode Clipper",
+      "factory": "DiodeClipper",
+      "category": "Drive"
+    },
+    {
+      "name": "Diode Rectifier",
+      "factory": "DiodeRectifier",
+      "category": "Drive"
+    },
+    {
+      "name": "Dirty Tube",
+      "factory": "TubeAmp",
+      "category": "Drive"
+    },
+    {
+      "name": "Distortion Plus",
+      "factory": "MXRDistortion",
+      "category": "Drive"
+    },
+    {
+      "name": "Flapjack",
+      "factory": "Flapjack",
+      "category": "Drive"
+    },
+    {
+      "name": "Fuzz Machine",
+      "factory": "FuzzMachine",
+      "category": "Drive"
+    },
+    {
+      "name": "GuitarML",
+      "factory": "GuitarMLAmp",
+      "category": "Drive"
+    },
+    {
+      "name": "Hysteresis",
+      "factory": "Hysteresis",
+      "category": "Drive"
+    },
+    {
+      "name": "Junior B",
+      "factory": "JuniorB",
+      "category": "Drive"
+    },
+    {
+      "name": "Tone King",
+      "factory": "KingOfToneDrive",
+      "category": "Drive"
+    },
+    {
+      "name": "Metal Face",
+      "factory": "MetalFace",
+      "category": "Drive"
+    },
+    {
+      "name": "Mouse Drive",
+      "factory": "MouseDrive",
+      "category": "Drive"
+    },
+    {
+      "name": "Muff Clipper",
+      "factory": "MuffClipper",
+      "category": "Drive"
+    },
+    {
+      "name": "Muff Drive",
+      "factory": "BigMuffDrive",
+      "category": "Drive"
+    },
+    {
+      "name": "Range Booster",
+      "factory": "RangeBooster",
+      "category": "Drive"
+    },
+    {
+      "name": "RONN",
+      "factory": "RONN",
+      "category": "Drive"
+    },
+    {
+      "name": "Tube Screamer",
+      "factory": "TubeScreamer",
+      "category": "Drive"
+    },
+    {
+      "name": "Waveshaper",
+      "factory": "Waveshaper",
+      "category": "Drive"
+    },
+    {
+      "name": "Warp",
+      "factory": "Warp",
+      "category": "Drive"
+    },
+    {
+      "name": "Yen Drive",
+      "factory": "ZenDrive",
+      "category": "Drive"
+    },
+    {
+      "name": "Amp IRs",
+      "factory": "AmpIRs",
+      "category": "Tone"
+    },
+    {
+      "name": "Bass Cleaner",
+      "factory": "BassCleaner",
+      "category": "Tone"
+    },
+    {
+      "name": "Bassman Tone",
+      "factory": "BassmanTone",
+      "category": "Tone"
+    },
+    {
+      "name": "Baxandall EQ",
+      "factory": "BaxandallEQ",
+      "category": "Tone"
+    },
+    {
+      "name": "Blonde Tone",
+      "factory": "BlondeTone",
+      "category": "Tone"
+    },
+    {
+      "name": "Graphic EQ",
+      "factory": "GraphicEQ",
+      "category": "Tone"
+    },
+    {
+      "name": "High Cut",
+      "factory": "HighCut",
+      "category": "Tone"
+    },
+    {
+      "name": "LoFi IRs",
+      "factory": "LofiIrs",
+      "category": "Tone"
+    },
+    {
+      "name": "Muff Tone",
+      "factory": "BigMuffTone",
+      "category": "Tone"
+    },
+    {
+      "name": "SVF",
+      "factory": "StateVariableFilter",
+      "category": "Tone"
+    },
+    {
+      "name": "Treble Booster",
+      "factory": "TrebleBooster",
+      "category": "Tone"
+    },
+    {
+      "name": "TS-Tone",
+      "factory": "TubeScreamerTone",
+      "category": "Tone"
+    },
+    {
+      "name": "Ladder Filter",
+      "factory": "LadderFilterProcessor",
+      "category": "Tone"
+    },
+    {
+      "name": "Chorus",
+      "factory": "Chorus",
+      "category": "Modulation"
+    },
+    {
+      "name": "Flanger",
+      "factory": "Flanger",
+      "category": "Modulation"
+    },
+    {
+      "name": "MIDI Modulator",
+      "factory": "MidiModulator",
+      "category": "Modulation"
+    },
+    {
+      "name": "Panner",
+      "factory": "Panner",
+      "category": "Modulation"
+    },
+    {
+      "name": "Param Modulator",
+      "factory": "ParamModulator",
+      "category": "Modulation"
+    },
+    {
+      "name": "Phaser4",
+      "factory": "Phaser4",
+      "category": "Modulation"
+    },
+    {
+      "name": "Phaser8",
+      "factory": "Phaser8",
+      "category": "Modulation"
+    },
+    {
+      "name": "Rotary",
+      "factory": "Rotary",
+      "category": "Modulation"
+    },
+    {
+      "name": "Scanner Vibrato",
+      "factory": "ScannerVibrato",
+      "category": "Modulation"
+    },
+    {
+      "name": "Solo-Vibe",
+      "factory": "UniVibe",
+      "category": "Modulation"
+    },
+    {
+      "name": "Tremolo",
+      "factory": "Tremolo",
+      "category": "Modulation"
+    },
+    {
+      "name": "Laser Trem",
+      "factory": "FrequencyShifter",
+      "category": "Modulation"
+    },
+    {
+      "name": "Clean Gain",
+      "factory": "CleanGain",
+      "category": "Utility"
+    },
+    {
+      "name": "DC Bias",
+      "factory": "DCBias",
+      "category": "Utility"
+    },
+    {
+      "name": "DC Blocker",
+      "factory": "DCBlocker",
+      "category": "Utility"
+    },
+    {
+      "name": "Frequency Splitter",
+      "factory": "FreqBandSplitter",
+      "category": "Utility"
+    },
+    {
+      "name": "Mixer",
+      "factory": "Mixer",
+      "category": "Utility"
+    },
+    {
+      "name": "Oscilloscope",
+      "factory": "Oscilloscope",
+      "category": "Utility"
+    },
+    {
+      "name": "Stereo Merger",
+      "factory": "StereoMerger",
+      "category": "Utility"
+    },
+    {
+      "name": "Stereo Splitter",
+      "factory": "StereoSplitter",
+      "category": "Utility"
+    },
+    {
+      "name": "Tuner",
+      "factory": "Tuner",
+      "category": "Utility"
+    },
+    {
+      "name": "Compressor",
+      "factory": "Compressor",
+      "category": "Other"
+    },
+    {
+      "name": "Crying Child",
+      "factory": "CryBaby",
+      "category": "Other"
+    },
+    {
+      "name": "Delay",
+      "factory": "DelayModule",
+      "category": "Other"
+    },
+    {
+      "name": "Envelope Filter",
+      "factory": "EnvelopeFilter",
+      "category": "Other"
+    },
+    {
+      "name": "Level Detective",
+      "factory": "LevelDetective",
+      "category": "Other"
+    },
+    {
+      "name": "Gate",
+      "factory": "Gate",
+      "category": "Other"
+    },
+    {
+      "name": "Octaver",
+      "factory": "Octaver",
+      "category": "Other"
+    },
+    {
+      "name": "Poly Octave",
+      "factory": "PolyOctave",
+      "category": "Other"
+    },
+    {
+      "name": "Shimmer Reverb",
+      "factory": "ShimmerReverb",
+      "category": "Other"
+    },
+    {
+      "name": "Smooth Reverb",
+      "factory": "SmoothReverb",
+      "category": "Other"
+    },
+    {
+      "name": "Spring Reverb",
+      "factory": "SpringReverbProcessor",
+      "category": "Other"
+    },
+    {
+      "name": "Krusher",
+      "factory": "Krusher",
+      "category": "Other"
+    }
+  ],
+  "status": "source-inventory-not-runtime-validation",
+  "asio_sdk": {
+    "url": "https://github.com/audiosdk/asio.git",
+    "commit": "496a0765b8bb9c26f764f22f9a9712a937177db2",
+    "license": "GPL-3.0 option",
+    "provenance": "Steinberg ASIO SDK distribution mirror; https://www.steinberg.net/developers/"
+  }
+}
